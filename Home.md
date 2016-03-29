@@ -25,7 +25,11 @@
 | :nth-child(n) |  nth child  |
 | :nth-child(even|odd) | even odd child |
 | :nth-child(Xn+Y) | every X element + Y [example](https://jsfiddle.net/sunmingtao/we7mp0ye/)|
-
+| :even            | even element |
+| :odd             | odd element  |
+| :eq(n)           | nth element (starting with 0)  |
+| :gt(n)           | after nth element |
+| :lt(n)           | before nth element |
 
 Ready handler
 
