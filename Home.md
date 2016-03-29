@@ -12,7 +12,13 @@
 | E[A$=V]  | end with V   |
 | E[A!=V]  | not equal to V, or not have attribute A |  
 | E[A*=V]  | contains V |
-  
+
+Ready handler
+
+    $(function($){
+        alert('$ = ' + $);
+    });
+
 # Java
 ## immutable map
 ## http async call
@@ -30,14 +36,56 @@
 |ss	   |Second (0-59).             |
 
 # SQL
-    select abc from table
-# Linux command
-List hidden files: `ls -a`
-# jQuery
-Ready handler
+## Oracle
+    select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
+    select TO_CHAR(SYSDATE, 'yyyy-mm-dd, HH24:mi:ss') from dual;
+| Parameter| Explanation                                                 |  
+|----------|:-----------------------------------------------------------:|
+|yy	   |Year                                                         |
+|YYYY	   |4-digit year                                                 |
+|MM	   |Month (01-12; JAN = 01).                                     |
+|MON	   |Abbreviated name of month.                                   |
+|MONTH	   |Name of month, padded with blanks to length of 9 characters. |
+|DD	   |Day of month (1-31).                                         |
+|HH	   |Hour of day (1-12).                                          |
+|HH12	   |Hour of day (1-12).                                          |
+|HH24	   |Hour of day (0-23).                                          |
+|MI	   |Minute (0-59).                                               |
+|SS	   |Second (0-59).                                               |
 
-    $(function($){
-        alert('$ = ' + $);
-    });
+# Linux/UNIT command
+| Command        | Description                             |  
+|----------------|:---------------------------------------:|
+|Ctrl+a	         | Go to start of a line                   |
+|Ctrl+e	         | Go to end of a line                     |
+|Ctrl+k	         | Delete rest of line                     |
+|mv a.txt b txt	 | rename a.txt to b.txt                   |
+|ls -a	         | list all files (including hidden files) |
+|rm -rf folder	 | delete folder and all its contents
+|grep 'abc' file |	 
+|scp msun@hammer:/export/home/msun/*.py . | Copy from remote server to local current folder |
+
+# Groovy
+### Loop through map list
+    map.each { id, value ->
+      println id +" "+value
+    }
+    list.each {
+      println it
+    }
+
+### Transform collection
+    def listAfterTransform = list.collect {
+        it + "yes"       
+    }
+
+### SQL
+    import groovy.sql.Sql;
+    Sql sql = Sql.newInstance(dbUrl, dbUser, dbPassword, "oracle.jdbc.OracleDriver")
+    def param = []
+    param.push('abc')
+    sql.eachRow(SQL_STR, param) { row ->
+        println row.col1 + " " + row.col2          
+    }
 
 [[Vi help|VI]]
