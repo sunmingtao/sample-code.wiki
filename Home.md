@@ -68,9 +68,11 @@ Ready handler
 |grep 'abc' file |	 
 
 Copy from remote server to local current folder
+    
     scp msun@hammer:/export/home/msun/*.py .
 
 Find .svn directory (-type d), then remove them and all their contents. Not sure what {} \ is for
+    
     find . -type d -name .svn -exec rm -rf {} \;
 
 
