@@ -15,21 +15,21 @@
 
 ### Position filter
 
-| Selector     | Description   |  
-|--------------|:-------------:|
-| :first       |  first match  |
-| :last        |  last match   |
-| :first-child  |  first child match |
-| :last-child   |  last child match |
-| :only-child   |  no sibling element, [example](https://jsfiddle.net/sunmingtao/f5nou76g/) | 
-| :nth-child(n) |  nth child  |
+| Selector             | Description   |  
+|----------------------|:-------------:|
+| :first               |  first match  |
+| :last                |  last match   |
+| :first-child         |  first child match |
+| :last-child          |  last child match |
+| :only-child          |  no sibling element, [example](https://jsfiddle.net/sunmingtao/f5nou76g/) | 
+| :nth-child(n)        |  nth child  |
 | :nth-child(even|odd) | even odd child |
-| :nth-child(Xn+Y) | every X element + Y [example](https://jsfiddle.net/sunmingtao/we7mp0ye/)|
-| :even            | even element |
-| :odd             | odd element  |
-| :eq(n)           | nth element (starting with 0)  |
-| :gt(n)           | after nth element |
-| :lt(n)           | before nth element |
+| :nth-child(Xn+Y)     | every X element + Y [example](https://jsfiddle.net/sunmingtao/we7mp0ye/)|
+| :even                | even element |
+| :odd                 | odd element  |
+| :eq(n)               | nth element (starting with 0)  [example](https://jsfiddle.net/sunmingtao/gcy4a55u/)|
+| :gt(n)               | after nth element [example](https://jsfiddle.net/sunmingtao/gcy4a55u/)|
+| :lt(n)               | before nth element [example](https://jsfiddle.net/sunmingtao/gcy4a55u/)|
 
 Ready handler
 
