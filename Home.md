@@ -56,7 +56,7 @@ Ready handler
 |MI	   |Minute (0-59).                                               |
 |SS	   |Second (0-59).                                               |
 
-# Linux/UNIT command
+# Linux/Unix command
 | Command        | Description                             |  
 |----------------|:---------------------------------------:|
 |Ctrl+a	         | Go to start of a line                   |
