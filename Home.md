@@ -19,9 +19,12 @@
 |--------------|:-------------:|
 | :first       |  first match  |
 | :last        |  last match   |
-| :first-child |  first child match |
-| :last-child  |  last child match |
-| :only-child  |  no sibling element, [example](https://jsfiddle.net/sunmingtao/f5nou76g/) | 
+| :first-child  |  first child match |
+| :last-child   |  last child match |
+| :only-child   |  no sibling element, [example](https://jsfiddle.net/sunmingtao/f5nou76g/) | 
+| :nth-child(n) |  nth child  |
+| :nth-child(even|odd) | even odd child |
+| :nth-child(Xn+Y) | every X element + Y [example](https://jsfiddle.net/sunmingtao/we7mp0ye/)|
 
 
 Ready handler
