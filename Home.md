@@ -20,9 +20,28 @@ Ready handler
     });
 
 # Java
+### Json
+    //Json string to List
+    List<Employee> list = new ObjectMapper().readValue(jsonString, TypeFactory.defaultInstance().constructCollectionType(List.class, Employee.class));
+    //JSON string to Object
+    Staff obj = new ObjectMapper().readValue(jsonInString, Staff.class);
+    //Object to JSON
+    new ObjectMapper().valueToTree(object);
 ### immutable map
+
+    private ImmutableMap<Integer, String> immutableMap = ImmutableMap.<Integer, String>builder()
+            .put(1, "Dog")
+            .put(2, "Cat")
+            .build();
+
 ### http async call
+
 ### assertThat
+    import static org.hamcrest.CoreMatchers.*;
+    import static org.junit.Assert.*;
+    
+    assertThat(actualValue, is("expectedValue"));
+    
 ### Restful
     //Call a restful service
     String str = new RestTemplate().getForObject(Uri, String.class);
