@@ -45,6 +45,7 @@ Ready handler
 ### Restful
     //Call a restful service
     String str = new RestTemplate().getForObject(Uri, String.class);
+
 ### FastDateFormat/SimpleDateFormat(Not thread safe)
 | Parameter| Explanation               |  
 |----------|:-------------------------:|
@@ -83,8 +84,7 @@ Ready handler
 |Ctrl+k	         | Delete rest of line                     |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
 |ls -a	         | list all files (including hidden files) |
-|rm -rf folder	 | delete folder and all its contents      |
-|grep 'abc' file |	 
+|rm -rf folder	 | delete folder and all its contents      |	 
 
 Copy from remote server to local current folder
     
@@ -143,4 +143,5 @@ search text 'SUNMINGTAO' (case insensitive -i) in folder msun recursively (-r)
 | Command        | Description              |  
 |----------------|:------------------------:|
 |Command+Alt+T   | Wrap try catch           |
+
 [[Vi help|VI]]
