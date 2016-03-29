@@ -88,4 +88,17 @@ Ready handler
         println row.col1 + " " + row.col2          
     }
 
+# VI
+
+| Command        | Description              |  
+|----------------|:------------------------:|
+|Ctrl+a	         | Go to start of a line    |
+|dd              | Delete a line            |
+|dw	         | Delete a word            |
+|0               | Beginning of a line      |
+|$	         | End of a line            |
+|A	         | End of a line and insert |
+|w	         | move forward a word      |
+|b	         | move backward a word     |
+
 [[Vi help|VI]]
