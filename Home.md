@@ -20,9 +20,12 @@ Ready handler
     });
 
 # Java
-## immutable map
-## http async call
-## assertThat
+### immutable map
+### http async call
+### assertThat
+### Restful
+    //Call a restful service
+    String str = new RestTemplate().getForObject(Uri, String.class);
 ### FastDateFormat/SimpleDateFormat(Not thread safe)
 | Parameter| Explanation               |  
 |----------|:-------------------------:|
@@ -101,4 +104,9 @@ Ready handler
 |w	         | move forward a word      |
 |b	         | move backward a word     |
 
+#Intellij
+
+| Command        | Description              |  
+|----------------|:------------------------:|
+|Command+Alt+T   | Wrap try catch           |
 [[Vi help|VI]]
