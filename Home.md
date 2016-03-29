@@ -13,6 +13,17 @@
 | E[A!=V]  | not equal to V, or not have attribute A |  
 | E[A*=V]  | contains V |
 
+### Position filter
+
+| Selector     | Description   |  
+|--------------|:-------------:|
+| :first       |  first match  |
+| :last        |  last match   |
+| :first-child |  first child match |
+| :last-child  |  last child match |
+| :only-child  |  no sibling element, [example](https://jsfiddle.net/sunmingtao/ukqLL1pa/13/) | 
+
+
 Ready handler
 
     $(function($){
