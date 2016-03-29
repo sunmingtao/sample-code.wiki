@@ -17,7 +17,17 @@
 ## immutable map
 ## http async call
 ## assertThat
-## FastDateFormat
+### FastDateFormat/SimpleDateFormat(Not thread safe)
+| Parameter| Explanation               |  
+|----------|:-------------------------:|
+|yy	   |Year                       |
+|MM	   |Month (01-12; JAN = 01).   |
+|MMM	   |Abbreviated name of month. |
+|dd	   |Day of month (1-31).       |
+|hh	   |Hour of day (1-12).        |
+|HH	   |Hour of day (0-23).        |
+|mm	   |Minute (0-59).             |
+|ss	   |Second (0-59).             |
 
 # SQL
     select abc from table
