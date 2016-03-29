@@ -64,9 +64,15 @@ Ready handler
 |Ctrl+k	         | Delete rest of line                     |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
 |ls -a	         | list all files (including hidden files) |
-|rm -rf folder	 | delete folder and all its contents
+|rm -rf folder	 | delete folder and all its contents      |
 |grep 'abc' file |	 
-|scp msun@hammer:/export/home/msun/*.py . | Copy from remote server to local current folder |
+
+Copy from remote server to local current folder
+    scp msun@hammer:/export/home/msun/*.py .
+
+Find .svn directory (-type d), then remove them and all their contents. Not sure what {} \ is for
+    find . -type d -name .svn -exec rm -rf {} \;
+
 
 # Groovy
 ### Loop through map list
