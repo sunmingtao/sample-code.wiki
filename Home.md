@@ -75,6 +75,13 @@ Find .svn directory (-type d), then remove them and all their contents. Not sure
     
     find . -type d -name .svn -exec rm -rf {} \;
 
+Find msun directory (-type d), search text 'sunmingtao' recursively (-r) in the msun folder
+
+    find . -type d -name msun -exec grep -r 'sunmingtao' {} \;
+
+search text 'SUNMINGTAO' (case insensitive -i) in folder msun recursively (-r) 
+
+    grep -ir 'SUNMINGTAO' msun
 
 # Groovy
 ### Loop through map list
