@@ -44,12 +44,22 @@
 | :parent              | element that has children (including text), but not empty elements |
 | :text                | input[type=text] |
 
+### Wrapped element set methods
+
+toArray(), get(n), first(), last(), eq(n)
 
 Ready handler
 
     $(function($){
         alert('$ = ' + $);
     });
+
+Loop through an array
+
+    $.each([2,3], function( index, value ) {
+        console.log(index + ":" + value);  
+    });
+
 
 # Java
 ### Json
