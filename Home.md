@@ -46,7 +46,7 @@
 
 ### Wrapped element set methods
 
-toArray(), get(n), first(), last(), eq(n)
+    toArray(), get(n), first(), last(), eq(n), index(element)
 
 Ready handler
 
