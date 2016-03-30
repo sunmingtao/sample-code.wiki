@@ -31,6 +31,20 @@
 | :gt(n)               | after nth element [example](https://jsfiddle.net/sunmingtao/gcy4a55u/)|
 | :lt(n)               | before nth element [example](https://jsfiddle.net/sunmingtao/gcy4a55u/)|
 
+### Custom filter
+    :button :checkbox :checked :disabled :enabled :file :hidden :image :input :password :radio :reset :selected :submit :visible
+
+| Selector             | Description   |  
+|----------------------|:-------------:|
+| :animated            |  ?  |
+| :contains('food')    | element contains the text food   |
+| :has(selector)       | element contains at least one element that matches the specified selector |
+| :header              | \<h1\> - \<h6\> |
+| :not(selector)       | negates |
+| :parent              | element that has children (including text), but not empty elements |
+| :text                | input[type=text] |
+
+
 Ready handler
 
     $(function($){
