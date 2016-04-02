@@ -78,6 +78,9 @@ Loop through an array
 
 ### http async call
 
+### Sets
+   Sets.difference(...)
+
 ### assertThat
     import static org.hamcrest.CoreMatchers.*;
     import static org.junit.Assert.*;
