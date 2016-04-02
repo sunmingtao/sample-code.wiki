@@ -131,9 +131,9 @@ Loop through an array
 |ls -a	         | list all files (including hidden files) |
 |rm -rf folder	 | delete folder and all its contents      |	 
 
-Copy from remote server to local current folder
+Copy from remote server to local current folder (recursive and forceful)
     
-    scp msun@hammer:/export/home/msun/*.py .
+    scp -rf msun@hammer:/export/home/msun/ .
 
 Find .svn directory (-type d), then remove them and all their contents. Not sure what {} \ is for
     
