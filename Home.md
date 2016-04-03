@@ -107,6 +107,9 @@ Loop through an array
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
     select TO_CHAR(SYSDATE, 'yyyy-mm-dd, HH24:mi:ss') from dual;
+epoch milliseconds
+    select (sysdate - TO_DATE('1970-01-01 00:00:00', 'yyyy-mm-dd hh24:mi:ss'))*1000*24*60*60 from dual;
+
 | Parameter| Explanation                                                 |  
 |----------|:-----------------------------------------------------------:|
 |yy	   |Year                                                         |
