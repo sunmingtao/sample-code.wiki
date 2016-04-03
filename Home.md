@@ -79,7 +79,13 @@ Loop through an array
 ### http async call
 
 ### Sets
-   Sets.difference(...)
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>19.0</version>
+    </dependency>
+   
+Sets.difference(...)
 
 ### assertThat
     import static org.hamcrest.CoreMatchers.*;
