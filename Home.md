@@ -152,6 +152,8 @@ epoch milliseconds
 |sudo chown newowner file | change owner                   |
 |sudo chmod 755 file | change permission [775 explain](https://www.maketecheasier.com/file-permissions-what-does-chmod-777-means/)|
 |groups           | which group you belong to   |
+|whoami           | current user |
+|echo "hello world" > a.txt | easiest way to create a file | 
 
 Copy from remote server to local current folder (recursive and forceful)
     
