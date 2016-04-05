@@ -147,8 +147,11 @@ epoch milliseconds
 |Ctrl+e	         | Go to end of a line                     |
 |Ctrl+k	         | Delete rest of line                     |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
-|ls -a	         | list all files (including hidden files) |
+|ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	 | delete folder and all its contents      |	 
+|sudo chown newowner file | change owner                   |
+|sudo chmod 755 file | change permission [775 explain](https://www.maketecheasier.com/file-permissions-what-does-chmod-777-means/)|
+|groups           | which group you belong to   |
 
 Copy from remote server to local current folder (recursive and forceful)
     
