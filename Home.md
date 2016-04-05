@@ -78,6 +78,15 @@ Loop through an array
 
 ### http async call
 
+    <dependency>
+        <groupId>com.ning</groupId>
+        <artifactId>async-http-client</artifactId>
+        <version>1.9.8</version>
+    </dependency>
+
+    AsyncHttpClient asyncHttpClient = new AsyncHttpClient();
+    Future<Response> f = asyncHttpClient.prepareGet(url).execute();
+
 ### Sets
     <dependency>
         <groupId>com.google.guava</groupId>
