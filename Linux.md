@@ -9,6 +9,9 @@
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
 |lpr a.txt 	 | Print out a.txt                         |
 |lpstat -p	 | Check available printers                |
+|head -5 a.txt	 | Show first 5 lines of the file          |
+|tail -5 a.txt	 | Show last 5 lines of the file           |
+|lpstat -p	 | Check available printers                |
 |ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	 | delete folder and all its contents      |	 
 |sudo chown newowner file | change owner                   |
