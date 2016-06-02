@@ -146,6 +146,8 @@ epoch milliseconds
 |Ctrl+a	         | Go to start of a line                   |
 |Ctrl+e	         | Go to end of a line                     |
 |Ctrl+k	         | Delete rest of line                     |
+|Ctrl+w	         | Delete a word                           |
+|Ctrl+x	         | Delete a line                           |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
 |ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	 | delete folder and all its contents      |	 
