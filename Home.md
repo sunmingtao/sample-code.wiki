@@ -150,6 +150,8 @@ epoch milliseconds
 |Ctrl+x	         | Delete a line                           |
 |sudo -i         | Become root user                        |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
+|lpr a.txt 	 | Print out a.txt                         |
+|lpstat -p	 | Check available printers                |
 |ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	 | delete folder and all its contents      |	 
 |sudo chown newowner file | change owner                   |
