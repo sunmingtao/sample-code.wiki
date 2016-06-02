@@ -148,6 +148,7 @@ epoch milliseconds
 |Ctrl+k	         | Delete rest of line                     |
 |Ctrl+w	         | Delete a word                           |
 |Ctrl+x	         | Delete a line                           |
+|sudo -i         | Become root user                        |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
 |ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	 | delete folder and all its contents      |	 
