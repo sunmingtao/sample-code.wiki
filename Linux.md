@@ -11,7 +11,9 @@
 |lpstat -p	 | Check available printers                |
 |head -5 a.txt	 | Show first 5 lines of the file          |
 |tail -5 a.txt	 | Show last 5 lines of the file           |
-|lpstat -p	 | Check available printers                |
+|sort a.txt	 | Sort the file                           |
+|uniq a.txt	 | Remove duplicate line of the file       |
+|diff -u a.txt b.txt	 | Check difference between two files       |
 |ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	 | delete folder and all its contents      |	 
 |sudo chown newowner file | change owner                   |
