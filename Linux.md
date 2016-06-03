@@ -44,3 +44,8 @@ Find msun directory (-type d), search text 'sunmingtao' recursively (-r) in the 
 search text 'SUNMINGTAO' (case insensitive -i) in folder msun recursively (-r) 
 
     grep -ir 'SUNMINGTAO' msun
+
+Find the process running on port 8080 and kill it
+
+    isof -i:8080
+    kill <pid>
