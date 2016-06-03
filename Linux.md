@@ -27,6 +27,7 @@
 |groups                     | which group you belong to               |
 |whoami                     | current user                            |
 |echo "hello world" > a.txt | easiest way to create a file            | 
+|echo "hello world" >> a.txt | Append contents to a file              | 
 
 Copy from remote server to local current folder (recursive and forceful)
     
