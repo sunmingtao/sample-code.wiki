@@ -13,7 +13,8 @@
 |tail -5 a.txt	 | Show last 5 lines of the file           |
 |sort a.txt	 | Sort the file                           |
 |uniq a.txt	 | Remove duplicate line of the file       |
-|cat a.txt \| wc -w	 | Count the words in the file      |
+|tar xvzf a.tar.gz	 | Extract tar.gz or tgz file      |
+|cat a.txt \| wc -w	 | Count the words in the file     |
 |diff -u a.txt b.txt	 | Check difference between two files       |
 |ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	 | delete folder and all its contents      |	 
