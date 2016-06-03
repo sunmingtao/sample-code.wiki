@@ -28,6 +28,7 @@
 |whoami                     | current user                            |
 |echo "hello world" > a.txt | easiest way to create a file            | 
 |echo "hello world" >> a.txt | Append contents to a file              | 
+|tail -f a.txt &            | Run the command in background           | 
 
 Copy from remote server to local current folder (recursive and forceful)
     
