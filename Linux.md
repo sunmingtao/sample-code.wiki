@@ -7,6 +7,7 @@
 |Ctrl+u          | Delete a line                           |
 |sudo -i         | Become root user                        |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
+|mkdir -p a/b	 | Create subdirectory when folder a doesn't exist |
 |lpr a.txt 	 | Print out a.txt                         |
 |lpstat -p	 | Check available printers                |
 |head -5 a.txt	 | Show first 5 lines of the file          |
