@@ -16,7 +16,7 @@
 |uniq a.txt	            | Remove duplicate line of the file       |
 |tar xvzf a.tar.gz	    | Extract tar.gz or tgz file              |
 |locate *.java	            | File file on local system               |
-|ln -s source dest	    | Create a soft link from source to dest  |
+|ln -s source dest	    | Create a soft link from source to dest [hard link vs soft link](http://linuxgazette.net/105/pitcher.html)  |
 |touch a.txt	            | Create empty file, if a.txt exists, change its last modified date    |
 |cat a.txt \| wc -w	    | Count the words in the file             |
 |diff -u a.txt b.txt	    | Check difference between two files      |
