@@ -12,3 +12,4 @@
 |u	         | Undo                     |
 |b	         | Move backward a word     |
 |o/O	         | Add a new line and insert mode     |
+|ZZ	         | Save and exit, same as :wq     |
