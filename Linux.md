@@ -1,31 +1,32 @@
-| Command        | Description                             |  
-|----------------|:---------------------------------------:|
-|Ctrl+a	         | Go to start of a line                   |
-|Ctrl+e	         | Go to end of a line                     |
-|Ctrl+k	         | Delete rest of line                     |
-|Ctrl+w	         | Delete a word                           |
-|Ctrl+u          | Delete a line                           |
-|sudo -i         | Become root user                        |
-|mv a.txt b txt	 | rename a.txt to b.txt                   |
-|mkdir -p a/b	 | Create subdirectory when folder a doesn't exist |
-|lpr a.txt 	 | Print out a.txt                         |
-|lpstat -p	 | Check available printers                |
-|head -5 a.txt	 | Show first 5 lines of the file          |
-|tail -5 a.txt	 | Show last 5 lines of the file           |
-|sort a.txt	 | Sort the file                           |
-|uniq a.txt	 | Remove duplicate line of the file       |
-|tar xvzf a.tar.gz	 | Extract tar.gz or tgz file      |
-|locate *.java	 | File file on local system     |
-|touch a.txt	 | Create empty file, if a.txt exists, change its last modified date    |
-|cat a.txt \| wc -w	 | Count the words in the file     |
-|diff -u a.txt b.txt	 | Check difference between two files       |
-|ls -ail	 | list all files (including hidden files) (a), inode (i), and permission (l) |
-|rm -rf folder	 | delete folder and all its contents      |	 
-|sudo chown newowner file | change owner                   |
-|sudo chmod 755 file | change permission [775 explain](https://www.maketecheasier.com/file-permissions-what-does-chmod-777-means/)|
-|groups           | which group you belong to   |
-|whoami           | current user |
-|echo "hello world" > a.txt | easiest way to create a file | 
+| Command                   | Description                             |  
+|---------------------------|:---------------------------------------:|
+|Ctrl+a	                    | Go to start of a line                   |
+|Ctrl+e	                    | Go to end of a line                     |
+|Ctrl+k	                    | Delete rest of line                     |
+|Ctrl+w	                    | Delete a word                           |
+|Ctrl+u                     | Delete a line                           |
+|sudo -i                    | Become root user                        |
+|mv a.txt b txt	            | rename a.txt to b.txt                   |
+|mkdir -p a/b	            | Create subdirectory when folder a doesn't exist |
+|lpr a.txt 	            | Print out a.txt                         |
+|lpstat -p	            | Check available printers                |
+|head -5 a.txt	            | Show first 5 lines of the file          |
+|tail -5 a.txt	            | Show last 5 lines of the file           |
+|sort a.txt	            | Sort the file                           |
+|uniq a.txt	            | Remove duplicate line of the file       |
+|tar xvzf a.tar.gz	    | Extract tar.gz or tgz file              |
+|locate *.java	            | File file on local system               |
+|ln -s source dest	    | Create a soft link from source to dest  |
+|touch a.txt	            | Create empty file, if a.txt exists, change its last modified date    |
+|cat a.txt \| wc -w	    | Count the words in the file             |
+|diff -u a.txt b.txt	    | Check difference between two files      |
+|ls -ail	            | list all files (including hidden files) (a), inode (i), and permission (l) |
+|rm -rf folder	            | delete folder and all its contents      |	 
+|sudo chown newowner file   | change owner                            |
+|sudo chmod 755 file        | change permission [775 explain](https://www.maketecheasier.com/file-permissions-what-does-chmod-777-means/)|
+|groups                     | which group you belong to               |
+|whoami                     | current user                            |
+|echo "hello world" > a.txt | easiest way to create a file            | 
 
 Copy from remote server to local current folder (recursive and forceful)
     
