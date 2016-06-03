@@ -4,7 +4,7 @@
 |Ctrl+e	         | Go to end of a line                     |
 |Ctrl+k	         | Delete rest of line                     |
 |Ctrl+w	         | Delete a word                           |
-|Ctrl+x	         | Delete a line                           |
+|Ctrl+u          | Delete a line                           |
 |sudo -i         | Become root user                        |
 |mv a.txt b txt	 | rename a.txt to b.txt                   |
 |lpr a.txt 	 | Print out a.txt                         |
