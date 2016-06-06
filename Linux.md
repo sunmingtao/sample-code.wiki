@@ -30,7 +30,8 @@
 |echo "hello world" >> a.txt | Append contents to a file              | 
 |tail -f a.txt &            | Run the command in background           | 
 |source ~/.bash_profile     | refresh the bash_profile after editing it        | 
-|history | tail             | list recent command history        | 
+|history | tail             | list recent command history            | 
+|export PS1='\w: '          | Change prompt to full path             | 
 
 Copy from remote server to local current folder (recursive and forceful)
     
