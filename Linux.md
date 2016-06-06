@@ -32,6 +32,7 @@
 |source ~/.bash_profile     | refresh the bash_profile after editing it        | 
 |history | tail             | list recent command history            | 
 |export PS1='\w: '          | Change prompt to full path             | 
+|export CDPATH=.:~:~/project| Define the base directory              |
 
 Copy from remote server to local current folder (recursive and forceful)
     
