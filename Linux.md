@@ -33,6 +33,7 @@
 |history | tail             | list recent command history            | 
 |export PS1='\w: '          | Change prompt to full path             | 
 |export CDPATH=.:~:~/project| Define the base directory              |
+|cd     -                   | swap between current and previous directory        |
 
 Copy from remote server to local current folder (recursive and forceful)
     
