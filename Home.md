@@ -111,12 +111,10 @@ Mock
         private Shoe shoe;
 
         @Test
-	public void hit14StandHard17() {
-		when(shoe.deal()).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE));
-		Dealer dealer = new Dealer(shoe);
-		dealer.hitOrStand();
-		assertThat(dealer.result().value(), is(17));
-	}
+        public void hit14StandHard17() {
+            when(shoe.deal()).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE));
+            ...
+        }
     }
 
     import static org.hamcrest.CoreMatchers.*;
