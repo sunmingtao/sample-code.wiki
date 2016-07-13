@@ -96,7 +96,29 @@ Loop through an array
    
 Sets.difference(...)
 
-### assertThat
+### Unit Test
+
+Mock
+    <dependency>
+        <groupId>org.mockito</groupId>
+        <artifactId>mockito-all</artifactId>
+        <version>1.8.5</version>
+    </dependency>
+
+    @RunWith(MockitoJUnitRunner.class)
+    public class Test {
+        @Mock
+        private Shoe shoe;
+
+        @Test
+	public void hit14StandHard17() {
+		when(shoe.deal()).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE));
+		Dealer dealer = new Dealer(shoe);
+		dealer.hitOrStand();
+		assertThat(dealer.result().value(), is(17));
+	}
+    }
+
     import static org.hamcrest.CoreMatchers.*;
     import static org.junit.Assert.*;
     
