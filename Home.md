@@ -71,6 +71,12 @@ Loop through an array
     new ObjectMapper().valueToTree(object);
 ### immutable map
 
+    <dependency>
+        <groupId>com.google.collections</groupId>
+        <artifactId>google-collections</artifactId>
+        <version>1.0-rc2</version>
+    </dependency>
+
     private ImmutableMap<Integer, String> immutableMap = ImmutableMap.<Integer, String>builder()
             .put(1, "Dog")
             .put(2, "Cat")
