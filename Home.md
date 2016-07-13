@@ -98,7 +98,6 @@ Sets.difference(...)
 
 ### Unit Test
 
-Mock
     <dependency>
         <groupId>org.mockito</groupId>
         <artifactId>mockito-all</artifactId>
