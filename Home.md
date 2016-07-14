@@ -132,6 +132,13 @@ Sets.difference(...)
     String str = new RestTemplate().getForObject(Uri, String.class);
 
 ### FastDateFormat/SimpleDateFormat(Not thread safe)
+
+    <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-lang3</artifactId>
+        <version>3.2</version>
+    </dependency>
+
 | Parameter| Explanation               |  
 |----------|:-------------------------:|
 |yy	   |Year                       |
