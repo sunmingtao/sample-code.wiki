@@ -139,6 +139,8 @@ Sets.difference(...)
         <version>3.2</version>
     </dependency>
 
+    DateParser DATE_PARSER = FastDateFormat.getInstance("yyyy-MM-dd");
+
 | Parameter| Explanation               |  
 |----------|:-------------------------:|
 |yy	   |Year                       |
