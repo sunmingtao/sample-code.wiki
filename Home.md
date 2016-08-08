@@ -139,6 +139,11 @@ Sets.difference(...)
         <version>1.4.192</version>
     </dependency>
 
+    Class.forName("org.h2.Driver");
+    Connection conn = DriverManager.getConnection("jdbc:h2:dbfolder/dbname", "sa", "");
+
+http://www.h2database.com/html/cheatSheet.html
+
 ### FastDateFormat/SimpleDateFormat(Not thread safe)
 
     <dependency>
