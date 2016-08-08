@@ -80,6 +80,15 @@ Sets.difference(...)
 
 http://www.h2database.com/html/cheatSheet.html
 
+### Bitwise operator
+
+| Normal   | Bitwise    |  
+|----------|:----------:|
+|y = x / 8 |y = x >> 3  |
+|y = x * 64|y = x << 6  |
+|y = x * 2 |y = x << 1  |
+|y = x & 3 |y = x % 4   |
+
 ### FastDateFormat/SimpleDateFormat(Not thread safe)
 
     <dependency>
