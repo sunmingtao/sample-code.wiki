@@ -131,6 +131,14 @@ Sets.difference(...)
     //Call a restful service
     String str = new RestTemplate().getForObject(Uri, String.class);
 
+### H2 Database
+
+    <dependency>
+        <groupId>com.h2database</groupId>
+        <artifactId>h2</artifactId>
+        <version>1.4.192</version>
+    </dependency>
+
 ### FastDateFormat/SimpleDateFormat(Not thread safe)
 
     <dependency>
