@@ -78,6 +78,12 @@ Click function
         alert($(this));
     });
 
+On function, can bind function to dynamically generated elements
+
+    $( "#dataTable tbody" ).on( "click", "tr", function() {
+        console.log( $( this ).text() );
+    });
+
 # SQL
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
