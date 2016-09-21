@@ -109,3 +109,15 @@ http://www.h2database.com/html/cheatSheet.html
 |HH	   |Hour of day (0-23).        |
 |mm	   |Minute (0-59).             |
 |ss	   |Second (0-59).             |
+
+### FieldUtils (Reflection)
+
+    import org.apache.commons.lang3.reflect.FieldUtils;
+    
+    public BigDecimal getHours(String fieldName){
+        try {
+            return (BigDecimal)FieldUtils.readField(this, fieldName, true);
+        } catch (IllegalAccessException e) {
+            return null;
+        }
+    }
