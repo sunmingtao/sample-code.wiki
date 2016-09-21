@@ -63,9 +63,9 @@ Loop through an array
 Loop through an array of jQuery elements
 
     $('input:radio:checked').each(function () {
-	if ($(this).attr('data-showOnClick') != null) {			
-	    alert($(this));
-	}		
+        if ($(this).attr('data-showOnClick') != null) {			
+            alert($(this));
+        }		
     });
 
 Select a radio button
@@ -75,7 +75,7 @@ Select a radio button
 Click function
 
     $("#id").click(function(event) {
-	alert($(this));
+        alert($(this));
     });
 
 # SQL
