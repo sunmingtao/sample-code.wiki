@@ -60,6 +60,24 @@ Loop through an array
         console.log(index + ":" + value);  
     });
 
+Loop through an array of jQuery elements
+
+    $('input:radio:checked').each(function () {
+	if ($(this).attr('data-showOnClick') != null) {			
+	    alert($(this));
+	}		
+    });
+
+Select a radio button
+
+    $("#id).prop("checked", true);
+
+Click function
+
+    $("#id").click(function(event) {
+	alert($(this));
+    });
+
 # SQL
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
