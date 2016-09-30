@@ -48,19 +48,19 @@
 
     toArray(), get(n), first(), last(), eq(n), index(element)
 
-Ready handler
+### Ready handler
 
     $(function($){
         alert('$ = ' + $);
     });
 
-Loop through an array
+### Loop through an array
 
     $.each([2,3], function( index, value ) {
         console.log(index + ":" + value);  
     });
 
-Loop through an array of jQuery elements
+### Loop through an array of jQuery elements
 
     $('input:radio:checked').each(function () {
         if ($(this).attr('data-showOnClick') != null) {			
@@ -68,28 +68,29 @@ Loop through an array of jQuery elements
         }		
     });
 
-Select a radio button
+### Select a radio button
 
     $("#id).prop("checked", true);
 
-Click function
+### Click function
 
     $("#id").click(function(event) {
         alert($(this));
     });
 
-On function, can bind function to dynamically generated elements
+### On function, bind function to dynamically generated elements
 
     $( "#dataTable tbody" ).on( "click", "tr", function() {
         console.log( $( this ).text() );
     });
 
-Number only field
+### Number only field
 
     //Enable numbers only for numerical inputs 
     function numbersOnlyInputs(){
 	$(".numbers-only").keydown(function (e) {
             // Allow: backspace, delete, tab, escape, enter and .
+            // 110 and 190 are for dot(.)
             if ($.inArray(e.keyCode, [46, 8, 9, 27, 13, 110, 190]) !== -1 ||
             // Allow: Ctrl+A, Command+A
             (e.keyCode === 65 && (e.ctrlKey === true || e.metaKey === true)) ||
@@ -104,6 +105,11 @@ Number only field
             }
         });
     }
+
+### check date is in dd-MM-yyyy or dd/MM/yyyy format
+
+    var dateReg = /^(?=\d)(?:(?:31(?!.(?:0?[2469]|11))|(?:30|29)(?!.0?2)|29(?=.0?2.(?:(?:(?:1[6-9]|[2-9]\d)?(?:0[48]|[2468][048]|[13579][26])|(?:(?:16|[2468][048]|[3579][26])00)))(?:\x20|$))|(?:2[0-8]|1\d|0?[1-9]))([-.\/])(?:1[012]|0?[1-9])\1(?:1[6-9]|[2-9]\d)?\d\d(?:(?=\x20\d)\x20|$))?(((0?[1-9]|1[012])(:[0-5]\d){0,2}(\x20[AP]M))|([01]\d|2[0-3])(:[0-5]\d){1,2})?$/;
+    dateReg.test(myDate);
 
 # SQL
 ## Oracle
