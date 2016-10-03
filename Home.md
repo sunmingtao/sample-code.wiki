@@ -115,6 +115,10 @@
 
     val.replace(/\s+/g, " ");
 
+### quickly create table
+
+http://jsfiddle.net/sunmingtao/hy734452/8/embedded/result/
+
 # SQL
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
