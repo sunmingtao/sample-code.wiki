@@ -119,6 +119,15 @@
 
     val.replace(/\s+/g, " ");
 
+### Check if a date is future date
+
+    function isFutureDate(element){
+        var selectedDate = element.datepicker('getDate');
+	var now = new Date();
+	now.setHours(23,59,59,59);
+	return selecteDate > now;
+    } 
+
 ### quickly create table
 
 http://jsfiddle.net/sunmingtao/hy734452/8/embedded/result/
