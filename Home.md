@@ -68,9 +68,13 @@
         }		
     });
 
-### Select a radio button
+### Select a radio button, Check/Uncheck a checkbox
 
     $("#id).prop("checked", true);
+
+### Check if a checkbox is checked
+
+    $('#id').is(":checked");
 
 ### Click function
 
