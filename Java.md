@@ -46,6 +46,10 @@ Sets.difference(...)
         <version>1.8.5</version>
     </dependency>
 
+    import org.mockito.Mock;
+    import org.mockito.runners.MockitoJUnitRunner;
+    import static org.mockito.Mockito.*;
+
     @RunWith(MockitoJUnitRunner.class)
     public class Test {
         @Mock
