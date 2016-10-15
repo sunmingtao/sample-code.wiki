@@ -128,6 +128,10 @@
         return selecteDate > now;
     } 
 
+### Simulate clicking a hyperlink
+
+    $('a')[0].click(); //$('a').click() doesn't work
+
 ### quickly create table
 
 http://jsfiddle.net/sunmingtao/hy734452/8/embedded/result/
