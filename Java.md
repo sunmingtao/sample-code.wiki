@@ -125,3 +125,15 @@ http://www.h2database.com/html/cheatSheet.html
             return null;
         }
     }
+
+### Predicate
+
+    import org.apache.commons.collections.CollectionUtils;
+    import org.apache.commons.collections.Predicate;
+
+    List<IncapAutoAssessPage> list = (List<IncapAutoAssessPage>) CollectionUtils.select(Arrays.asList(values()), new Predicate(){
+        @Override
+        public boolean evaluate(Object object) {
+            return ((IncapAutoAssessPage)object).isNormalPage();
+        }
+    });
