@@ -131,9 +131,9 @@ http://www.h2database.com/html/cheatSheet.html
     import org.apache.commons.collections.CollectionUtils;
     import org.apache.commons.collections.Predicate;
 
-    List<IncapAutoAssessPage> list = (List<IncapAutoAssessPage>) CollectionUtils.select(Arrays.asList(values()), new Predicate(){
+    List<String> list = (List<String>) CollectionUtils.select(ListToFilter, new Predicate(){
         @Override
         public boolean evaluate(Object object) {
-            return ((IncapAutoAssessPage)object).isNormalPage();
+            return !((String)object).isEmpty();
         }
     });
