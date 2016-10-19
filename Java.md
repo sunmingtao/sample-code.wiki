@@ -137,3 +137,21 @@ http://www.h2database.com/html/cheatSheet.html
             return !((String)object).isEmpty();
         }
     });
+
+### Joda
+
+    <dependency>
+        <groupId>joda-time</groupId>
+        <artifactId>joda-time</artifactId>
+        <version>2.3</version>
+    </dependency>
+
+    import org.joda.time.DateTime;
+
+    public static Date plusDays(Date date, int day){
+        if (date == null){
+            return null;
+        }
+        return new DateTime(date).plusDays(day).toDate();
+    }
+
