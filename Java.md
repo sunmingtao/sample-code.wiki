@@ -57,7 +57,7 @@ Sets.difference(...)
 
         @Test
         public void hit14StandHard17() {
-            when(shoe.deal()).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE));
+            when(shoe.deal(anyLong(), any(Date.class))).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE));
             ...
         }
     }
