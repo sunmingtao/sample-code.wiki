@@ -136,6 +136,10 @@
 
 http://jsfiddle.net/sunmingtao/hy734452/8/embedded/result/
 
+### Rounding up to 2 decimal points
+
+    $('#id').val($('#id').val().toFixed(2));
+
 # SQL
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
