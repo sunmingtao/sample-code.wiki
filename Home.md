@@ -140,6 +140,13 @@ http://jsfiddle.net/sunmingtao/hy734452/8/embedded/result/
 
     $('#id').val($('#id').val().toFixed(2));
 
+
+### Check if not undefined
+
+    function notNull(v){
+        return typeof v !== 'undefined' && v !== null;
+    }
+
 # SQL
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
