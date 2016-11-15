@@ -155,3 +155,12 @@ http://www.h2database.com/html/cheatSheet.html
         return new DateTime(date).plusDays(day).toDate();
     }
 
+### Find first item in a list
+
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>16.0.1</version>
+    </dependency> 
+
+    Iterables.getFirst(list, null);
