@@ -29,14 +29,15 @@
     AsyncHttpClient asyncHttpClient = new AsyncHttpClient();
     Future<Response> f = asyncHttpClient.prepareGet(url).execute();
 
-### Sets
+### Sets, Lists
     <dependency>
         <groupId>com.google.guava</groupId>
         <artifactId>guava</artifactId>
         <version>19.0</version>
     </dependency>
    
-Sets.difference(...)
+    Sets.difference(...)
+    List<String> list = Lists.newArrayList();
 
 ### Unit Test
 
