@@ -164,3 +164,15 @@ http://www.h2database.com/html/cheatSheet.html
     </dependency> 
 
     Iterables.getFirst(list, null);
+
+
+### Joiner, Splitter
+
+    <dependency>
+        <groupId>com.google.guava</groupId>
+        <artifactId>guava</artifactId>
+        <version>2.2.4</version>
+    </dependency>   
+
+    Joiner.on(",").skipNulls().join(Arrays.asList("a", "b", null));
+    Splitter.on(',').trimResults().omitEmptyStrings().split(str)
