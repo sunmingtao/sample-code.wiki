@@ -88,7 +88,7 @@
         console.log( $( this ).text() );
     });
 
-### Number only field
+### Numbers-only (number and dot), Digits-only (number), Alphanumeric-only (letters and numbers)
 
     //Enable numbers only for numerical inputs 
     function numbersOnlyInputs(){
@@ -107,6 +107,30 @@
             if ((e.shiftKey || (e.keyCode < 48 || e.keyCode > 57)) && (e.keyCode < 96 || e.keyCode > 105)) {
                 e.preventDefault();
             }
+        });
+    }
+
+    function alphanumericInputs(){
+        $(".alphanumeric-only").keydown(function (e) {
+            // Allow: backspace, delete, tab, escape, enter and .
+            if ($.inArray(e.keyCode, [46, 8, 9, 27, 13]) !== -1 ||
+                    // Allow: Ctrl+A, Command+A
+                    (e.keyCode === 65 && (e.ctrlKey === true || e.metaKey === true)) ||
+                    // Allow: home, end, left, right, down, up
+                    (e.keyCode >= 35 && e.keyCode <= 40)) {
+                            // let it happen, don't do anything
+                            return;
+            }
+            if (e.keyCode >= 96 && e.keyCode <= 105){ //0-9 on small keyboard
+                return; 
+            }
+            if (e.keyCode >= 48 && e.keyCode <= 57 && !e.shiftKey){ //0-9 on big keyboard
+                return;
+            }
+            if (e.keyCode >= 65 && e.keyCode <= 90) { //a-zA-Z
+                return;
+            }
+            e.preventDefault();
         });
     }
 
