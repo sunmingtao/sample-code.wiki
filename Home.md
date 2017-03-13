@@ -189,6 +189,14 @@ http://jsfiddle.net/sunmingtao/hy734452/8/embedded/result/
         return typeof v !== 'undefined' && v !== null;
     }
 
+### Sort array in descending order
+
+    arr.sort(function(a, b){return b-a});
+
+### Convert array to comma separated string
+
+    arr.join(", ");
+
 # SQL
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
