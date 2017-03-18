@@ -72,6 +72,14 @@
 
     $("#id).prop("checked", true);
 
+### Check a radio button by its name and value
+    
+    $("input[name='gender'][value='F']").prop("checked", true);
+
+### Check radio button's value given the name attribute
+    
+    var value = $("input[name='gender']:checked");
+
 ### Check if a checkbox is checked
 
     $('#id').is(":checked");
