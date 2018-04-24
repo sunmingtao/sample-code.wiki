@@ -53,13 +53,13 @@
 
     @RunWith(MockitoJUnitRunner.class)
     public class Test {
-        @Mock
-        private Shoe shoe;
+        @Mock private Shoe shoe;
+        @Spy private Shoe shoe2 = new Shoe();
 
         @Test
         public void hit14StandHard17() {
-            when(shoe.deal(anyLong(), any(Date.class))).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE));
-            ...
+            when(shoe.deal(anyLong(), any(Date.class))).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)); //This syntax works for Mock
+            doReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)).when(shoe2).deal(anyLong(), any(Date.class));  //This syntax works for Spy
         }
     }
 
