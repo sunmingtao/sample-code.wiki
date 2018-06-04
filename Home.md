@@ -205,6 +205,14 @@ http://jsfiddle.net/sunmingtao/hy734452/8/embedded/result/
 
     arr.join(", ");
 
+### Add custom function to Array prototype
+
+    if (!Array.prototype.contains) {
+        Array.prototype.contains = function(item) {
+            return this.indexOf(item) >= 0;
+        }
+    }
+
 # SQL
 ## Oracle
     select TO_DATE('1981-08-20, 18:00:00', 'yyyy-mm-dd, HH24:mi:ss') from dual;
