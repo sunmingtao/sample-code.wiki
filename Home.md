@@ -238,10 +238,12 @@ epoch milliseconds
 ## DB2
 
 Find the the column that violates Not null constraint
+    
     SELECT * FROM SYSCAT.COLUMNS WHERE TABNAME = 'TISH_ATTACHMENTS' AND COLNO = '13' 
 
 
 # Linux/Unix command
+    
     grep
 
 # Groovy
