@@ -26,3 +26,17 @@ Remove all columns with at least one missing value
 Replace all NA's the value that comes directly after it in the same column, then replace all the remaining na's with 0
     
     data_set.fillna(method = 'bfill', axis=0).fillna(0)
+
+Add a new column to data set
+
+    data_set['NewColomn'] = data_set['Age'].isnull()
+
+Find all the columns in a dataset
+
+    data_set.columns
+
+For in if syntax
+
+    a=[1,2,3,4,5]
+    b = [v for v in a if v%2 ==0] # [2,4]
+
