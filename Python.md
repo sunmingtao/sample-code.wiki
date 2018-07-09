@@ -9,9 +9,11 @@ Find missing data
     # The total number of missing data cells
     missing_data_summary.sum()
 
-Find the size of data set
+Data set attributes
 
-    data_set.shape #tuple
+    data_set.shape #Find the size - tuple
+    data_set.columns #Find all columns
+    data_set.Sex #Find all values of 'Sex' column
 
 Product of a tuple
 
@@ -30,10 +32,6 @@ Replace all NA's the value that comes directly after it in the same column, then
 Add a new column to data set
 
     data_set['NewColomn'] = data_set['Age'].isnull()
-
-Find all the columns in a dataset
-
-    data_set.columns
 
 For in if syntax
 
