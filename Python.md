@@ -1,3 +1,10 @@
+Read and write CSV with encoding
+    
+    import pandas as pd
+    data_set = pd.read_csv("train.csv") # default encoding is utf-8
+    data_set = pd.read_csv("train.csv", encoding='utf-8')
+    data_set.to_csv("train-utf8.csv")
+
 Look at first 5 rows
 
     data_set.sample(5)
