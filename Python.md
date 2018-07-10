@@ -51,3 +51,8 @@ Parse date
     month = date_parsed.month
     year = date_parsed.year
 
+Encode and decode
+
+    before = '你好'
+    after = before.encode("utf8", errors = "replace")
+    print(after.decode("utf8"))
