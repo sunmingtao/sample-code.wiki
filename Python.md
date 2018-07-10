@@ -42,3 +42,12 @@ Find accuracy of the prediction
 
     from sklearn import metrics
     metrics.accuracy_score(y_test, y_pred)
+
+Parse date
+
+    date = '20/08/1981'
+    date_parsed = pd.to_datetime(date, format = "%d/%m/%Y")
+    day = date_parsed.day
+    month = date_parsed.month
+    year = date_parsed.year
+
