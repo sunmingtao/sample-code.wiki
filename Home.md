@@ -243,8 +243,13 @@ Find the the column that violates Not null constraint
 
 
 # Linux/Unix command
+
+Redirect both stdout and stdin to a file    
     
-    grep
+    ls -ld /tmp /tnt > output.txt 2>&1
+
+
+
 
 # Groovy
 ### Loop through map list
