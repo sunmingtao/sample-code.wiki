@@ -56,3 +56,10 @@ Encode and decode
     before = '你好'
     after = before.encode("utf8", errors = "replace")
     print(after.decode("utf8"))
+
+Read rawdata and detect charcoding
+
+    import chardet
+
+    with open("ming.csv", 'rb') as rawdata:
+        result = chardet.detect(rawdata.read(10000))
