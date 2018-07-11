@@ -55,3 +55,16 @@ Find the process running on port 8080 and kill it
 
     isof -i:8080
     kill <pid>
+
+Replace text - sed
+
+    #Replace first occurrence of 'abc' with ?
+    echo abcdeabc | sed "s/abc/?/" # print ?deabc
+    #Replace first occurrence of 'abc' with ?
+    echo abcdeabc | sed "s/abc/?/g" # print ?de?
+
+Execute the code first in Back quote `
+
+    a=echo abc # command not found error
+    a=`echo abc`
+    echo $a # print abc
