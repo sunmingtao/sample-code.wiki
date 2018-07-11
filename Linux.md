@@ -82,8 +82,7 @@ Command line arguments
    
     #./run.sh arg1 arg2 arg3
     a1 = $1 # a1=arg1
-    a2 = $2 // a2=arg2
-    a3 = $3 // a3=arg3
-    params=$@ 
-    #params=arg1 arg2 arg3 
-    number_of_argument = $# // number_of_argument=3
+    a2 = $2 # a2=arg2
+    a3 = $3 # a3=arg3
+    params=$@ # params=arg1 arg2 arg3 
+    number_of_argument = $# # number_of_argument=3
