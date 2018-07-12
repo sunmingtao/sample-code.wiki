@@ -77,3 +77,11 @@ Data set unique, sort, lower case
     sorted_names = unique_names.sort()
     lower_name_column = data_set['Name'].str.lower()
     trimmed_name_column = data_set['Name'].str.strip()
+
+Find similar words
+
+    import fuzzywuzzy
+    from fuzzywuzzy import process
+
+    trimmed_name_column = data_set['Name'].str.strip()
+    matches = fuzzywuzzy.process.extract("Braund, Mr. Owen Harris", trimmed_name_column, limit=10, scorer=fuzzywuzzy.fuzz.token_sort_ratio)
