@@ -70,3 +70,9 @@ Read rawdata and detect charcoding
 
     with open("ming.csv", 'rb') as rawdata:
         result = chardet.detect(rawdata.read(10000))
+
+Data set unique, sort, lower case
+
+    unique_names = data_set['Name'].unique()
+    sorted_names = unique_names.sort()
+    lower_name_column = data_set['Name'].str.lower()
