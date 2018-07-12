@@ -76,3 +76,4 @@ Data set unique, sort, lower case
     unique_names = data_set['Name'].unique()
     sorted_names = unique_names.sort()
     lower_name_column = data_set['Name'].str.lower()
+    trimmed_name_column = data_set['Name'].str.strip()
