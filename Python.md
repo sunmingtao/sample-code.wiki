@@ -44,7 +44,9 @@ For in if syntax
 
     a=[1,2,3,4,5]
     b = [v for v in a if v%2 ==0] # [2,4]
-
+    # Get the index of the list
+    print ([i for i, e in enumerate([1, 2, 1]) if e == 1])   
+ 
 Find accuracy of the prediction
 
     from sklearn import metrics
