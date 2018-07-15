@@ -105,4 +105,11 @@ Select rows from data set
 
 Split a string separated by comma
 
-   str = "abc,def".split(',') # ['abc', 'def']
+    str = "abc,def".split(',') # ['abc', 'def']
+
+Convert a True/False series to 1/0 Series
+
+    from pandas import Series
+    series = Series([True, False, True])
+    series.astype(int) #[1,0,1]
+
