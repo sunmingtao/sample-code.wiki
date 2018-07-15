@@ -92,3 +92,17 @@ Print mix objects - convert object to string
     
     l = ['a','b']
     print ('list is'+str(l))
+
+Data set Group by and mean
+
+    sex_survive_rate = data_set.groupby('Sex').mean()
+
+Select rows from data set
+    
+    #Select the rows with 'Name' column contains 'Master'
+    boys = train[train['Name'].str.contains('Master')] 
+    print(type(boys)) # DataFrame
+
+Split a string separated by comma
+
+   str = "abc,def".split(',') # ['abc', 'def']
