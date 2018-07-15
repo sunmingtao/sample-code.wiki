@@ -113,3 +113,9 @@ Convert a True/False series to 1/0 Series
     series = Series([True, False, True])
     series.astype(int) #[1,0,1]
 
+Data frame custom index
+
+    normal_index_data_frame = DataFrame({'col1': [1, 2], 'col2': [3, 4]})
+    print(list(normal_index_data_frame.index)) # [0, 1]
+    custom_index_data_frame = DataFrame({'col1': [1, 2], 'col2': [3, 4]}, index=['a','b'])
+    print(list(custom_index_data_frame.index)) # ['a', 'b']
