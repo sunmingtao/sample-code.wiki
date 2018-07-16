@@ -119,3 +119,8 @@ Data frame custom index
     print(list(normal_index_data_frame.index)) # [0, 1]
     custom_index_data_frame = DataFrame({'col1': [1, 2], 'col2': [3, 4]}, index=['a','b'])
     print(list(custom_index_data_frame.index)) # ['a', 'b']
+
+Drop a column from data set
+
+    data_set = data_set.drop('Cabin', axis = 1) # axis=0 means drop row, axis=1 means drop colomn
+    data_set.drop('Cabin', axis = 1, inplace = True) # Same effect as first line
