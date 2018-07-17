@@ -143,3 +143,12 @@ Slice/substring: a[start:end:step] # start through not past end, by step
     print (a[4:0:-1]) #edcb
     print (a[-2::-1]) #fedceba
     print (a[:-3:-1]) #gf
+
+Lambda function
+
+    def test_lambda(n):
+        return lambda x: x+n
+
+    func = test_lambda(5)
+
+    func(4) # print 9
