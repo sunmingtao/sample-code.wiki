@@ -124,3 +124,8 @@ Drop a column from data set
 
     data_set = data_set.drop('Cabin', axis = 1) # axis=0 means drop row, axis=1 means drop colomn
     data_set.drop('Cabin', axis = 1, inplace = True) # Same effect as first line
+
+Iterate through rows of data set
+
+    for index, row in data_set.iterrows():
+        print (str(index)+' '+str(row[0])+ ' '+str(row[1]))
