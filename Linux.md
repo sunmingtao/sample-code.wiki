@@ -87,3 +87,9 @@ Command line arguments
     a3 = $3 # a3=arg3
     params=$@ # params=arg1 arg2 arg3 
     number_of_argument = $# # number_of_argument=3
+
+Go to the previous folder with pushd and popd
+    pushd 1
+    cd 2
+    cd 3
+    popd #back to original folder where pushd 1 was executed
