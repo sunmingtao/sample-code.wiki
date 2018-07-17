@@ -130,7 +130,7 @@ Iterate through rows of data set
     for index, row in data_set.iterrows():
         print (str(index)+' '+str(row[0])+ ' '+str(row[1]))
 
-Slice/substring: a[start:end:step] # start through not past end, by step
+Slice/substring: a[start : end : step] # start through not past end, by step
 
     a='abcdefg'
     print (a[0:4]) #abcd
