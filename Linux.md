@@ -34,7 +34,7 @@
 |export PS1='\w: '          | Change prompt to full path             | 
 |export CDPATH=.:~:~/project| Define the base directory              |
 |cd     -                   | swap between current and previous directory        |
-|ps -ef | grep ndp          | Find processes that contain 'ndp'          |  
+|<code>ps -ef | grep ndp</code>          | Find processes that contain 'ndp'          |  
 
 Copy from remote server to local current folder (recursive and forceful)
     
