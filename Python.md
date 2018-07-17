@@ -129,3 +129,17 @@ Iterate through rows of data set
 
     for index, row in data_set.iterrows():
         print (str(index)+' '+str(row[0])+ ' '+str(row[1]))
+
+Slice/substring: a[start:end:step] # start through not past end, by step
+
+    a='abcdefg'
+    print (a[0:4]) #abcd
+    print (a[0:-1]) #abcdef
+    print (a[:-1]) #abcdef
+    print (a[0:4:1]) #abcd
+    print (a[0:4:2]) #ac
+    print (a[::1]) #abcdefg
+    print (a[::-1]) #gfedcba
+    print (a[4:0:-1]) #edcb
+    print (a[-2::-1]) #fedceba
+    print (a[:-3:-1]) #gf
