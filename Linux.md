@@ -30,11 +30,11 @@
 |echo "hello world" >> a.txt | Append contents to a file              | 
 |tail -f a.txt &            | Run the command in background           | 
 |source ~/.bash_profile     | refresh the bash_profile after editing it        | 
-|history | tail             | list recent command history            | 
+|history \| tail             | list recent command history            | 
 |export PS1='\w: '          | Change prompt to full path             | 
 |export CDPATH=.:~:~/project| Define the base directory              |
 |cd     -                   | swap between current and previous directory        |
-|<code>ps -ef | grep ndp</code>          | Find processes that contain 'ndp'          |  
+|ps -ef \| grep ndp        | Find processes that contain 'ndp'          |  
 
 Copy from remote server to local current folder (recursive and forceful)
     
