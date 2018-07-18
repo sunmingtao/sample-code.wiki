@@ -152,3 +152,29 @@ Lambda function
     func = test_lambda(5)
 
     func(4) # print 9
+
+Data frame pivot table
+
+    df = pd.DataFrame({"A": ["foo", "foo", "foo", "foo", "foo",
+                         "bar", "bar", "bar", "bar"],
+                      "B": ["one", "one", "one", "two", "two",
+                         "one", "one", "two", "two"],
+                      "C": ["small", "large", "large", "small",
+                         "small", "large", "small", "small",
+                         "large"],
+                      "D": [1, 2, 2, 3, 3, 4, 5, 6, 7]})
+    df.pivot_table(values='D', index=['A', 'B'], aggfunc=np.sum)
+
+              D
+    A   B      
+    bar one   9
+        two  13
+    foo one   5
+        two   6
+
+    df.pivot_table(values='D', index=['A'], columns=['B'], aggfunc=np.sum)
+
+    B    one  two
+    A            
+    bar    9   13
+    foo    5    6
