@@ -331,3 +331,41 @@
     arg_after_vargs(1,2,3) # Wrong
     arg_after_vargs(1,2,c=3) # Correct    
 
+## Global and nonlocal
+
+    num = 1
+    def fun1():  
+        num = 123
+        print('local', num)
+    fun1()
+    print('global', num)
+  
+    Output:
+    local 123
+    global 1
+
+    num = 1
+    def fun1():  
+        global num
+        num = 123
+        print('local', num)
+    fun1()
+    print('global', num)
+  
+    Output:
+    local 123
+    global 123
+
+    def outer():
+        num = 10
+        def inner():
+            nonlocal num
+            num = 100
+            print(num)
+        inner()
+        print(num)
+    outer()
+
+    Output:
+    100
+    100
