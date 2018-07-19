@@ -207,3 +207,10 @@ Double * and Double /
     print (2 ** 4) # 2^4 = 16
     print (3 / 2) # 1.5
     print (3 // 2) # 1, remove decimal point
+
+Define 1 element tuple
+ 
+    tup = (1)
+    print (type(tup)) #int, not a tuple
+    tup = (1,)
+    print (type(tup)) #tuple
