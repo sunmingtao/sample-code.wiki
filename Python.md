@@ -298,3 +298,28 @@
             sys.exit()
 
     Output is 0 1 1 2 3 5 8 13 21 34 55 
+
+## *vargs and **vargs
+
+    def test_vartuple(arg1, *vartuple):
+        print("formal arg:", arg1)
+        print("vartuple:", vartuple)
+
+    test_vartuple(10)
+    test_vartuple(70, 60, 50)
+    Output:
+    formal arg: 10
+    vartuple: ()
+    formal arg: 70
+    vartuple: (60, 50) 
+        
+    def test_vardict(farg, **vardict):
+        print ("formal arg:", farg)
+        print ("vardict:", vardict)
+
+    test_vardict('a', a=2, b=3)
+    Output:
+    
+    def test2(*varg1, **varg2):
+        print("arg1:", varg1)
+        print("arg2:", varg2)
