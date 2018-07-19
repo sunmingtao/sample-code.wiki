@@ -319,7 +319,15 @@
 
     test_vardict('a', a=2, b=3)
     Output:
-    
-    def test2(*varg1, **varg2):
-        print("arg1:", varg1)
-        print("arg2:", varg2)
+    formal arg: a
+    vardict: {'a': 2, 'b': 3}
+
+## Argument after *vargs must be keyword argument
+
+    def arg_after_vargs(a, b, *varg, c):
+        print(varg)
+        return a+b+c
+
+    arg_after_vargs(1,2,3) # Wrong
+    arg_after_vargs(1,2,c=3) # Correct    
+
