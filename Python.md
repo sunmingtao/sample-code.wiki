@@ -201,3 +201,9 @@ Print new line and escape new line
     oob
     print(r'Ru\noob')
     Ru\noob
+
+Double * and Double /
+
+    print (2 ** 4) # 2^4 = 16
+    print (3 / 2) # 1.5
+    print (3 // 2) # 1, remove decimal point
