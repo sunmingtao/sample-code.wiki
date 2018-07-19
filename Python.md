@@ -233,3 +233,14 @@ Set
     print(a | b)  # a or b, {'a', 'z', 'r', 'd', 'c', 'l', 'm', 'b'}
     print(a & b)  # a and b, {'a', 'c'}
     print(a ^ b)  # either a or b, but not in (a and b), {'z', 'b', 'r', 'd', 'm', 'l'}
+
+Create an executable python file, called run.py
+The content of run.py
+
+    #! /usr/bin/env python3
+    print ("Hello, Python!")
+
+Command line
+
+    chmod +x run.py
+    ./run.py
