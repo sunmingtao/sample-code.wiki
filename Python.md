@@ -235,12 +235,22 @@ Set
     print(a ^ b)  # either a or b, but not in (a and b), {'z', 'b', 'r', 'd', 'm', 'l'}
 
 Create an executable python file, called run.py
-The content of run.py
+  #### The content of run.py
 
     #! /usr/bin/env python3
     print ("Hello, Python!")
 
-Command line
+  #### Command line
 
     chmod +x run.py
     ./run.py
+
+is and id() which returns address of memory
+
+    a = 'abcdefg'
+    b = 'abcdefg'
+
+    print(id(a))
+    print(id(b))
+    print (id(a) == id(b)) # True
+    print (a is b) # True
