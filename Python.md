@@ -193,3 +193,11 @@ DataFrame set index (Move a column to index)
     2014      4    40
     2013      7    84
     2014     10    31
+
+Print new line and escape new line
+
+    print('Ru\noob') 
+    Ru
+    oob
+    print(r'Ru\noob')
+    Ruoob
