@@ -214,3 +214,22 @@ Define 1 element tuple
     print (type(tup)) #int, not a tuple
     tup = (1,)
     print (type(tup)) #tuple
+
+Set
+
+    student = {'Tom', 'Jim', 'Mary', 'Tom', 'Jack', 'Rose'}
+    print(student)  # Remove duplicates
+
+    if ('Rose' in student):
+        print('Rose in set')
+    else:
+        print('Rose not in set')
+
+    a = set('abracadabra')
+    b = set('alacazam')
+
+    print(a)
+    print(a - b)  # a minus b, {'b', 'd', 'r'}
+    print(a | b)  # a or b, {'a', 'z', 'r', 'd', 'c', 'l', 'm', 'b'}
+    print(a & b)  # a and b, {'a', 'c'}
+    print(a ^ b)  # either a or b, but not in (a and b), {'z', 'b', 'r', 'd', 'm', 'l'}
