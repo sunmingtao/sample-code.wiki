@@ -1,3 +1,7 @@
+## Print values of different types
+
+    print('abc', 5678)    
+
 ## Read and write CSV with encoding
     
     import pandas as pd
