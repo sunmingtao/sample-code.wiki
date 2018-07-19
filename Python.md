@@ -200,4 +200,4 @@ Print new line and escape new line
     Ru
     oob
     print(r'Ru\noob')
-    Ruoob
+    Ru\noob
