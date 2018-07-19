@@ -1,58 +1,58 @@
-Read and write CSV with encoding
+## Read and write CSV with encoding
     
     import pandas as pd
     data_set = pd.read_csv("train.csv") # default encoding is utf-8
     data_set = pd.read_csv("train.csv", encoding='utf-8')
     data_set.to_csv("train-utf8.csv")
 
-Look at first 5 rows
+## Look at first 5 rows
 
     data_set.sample(5)
 
-Find missing data
+## Find missing data
 
     # null value Series object
     missing_data_summary = data_set.isnull().sum()
     # The total number of missing data cells
     missing_data_summary.sum()
 
-Data set attributes
+## Data set attributes
 
     data_set.shape #Find the size - tuple
     data_set.columns #Find all columns
     data_set.Sex #Find all values of 'Sex' column
 
-Product of a tuple
+## Product of a tuple
 
     import numpy as np
     tup = (3,5)
     np.product(tup) # 15
 
-Remove all columns with at least one missing value
+## Remove all columns with at least one missing value
     
     columns_with_na_dropped = data_set.dropna(axis=1)
 
-Replace all NA's the value that comes directly after it in the same column, then replace all the remaining na's with 0
+## Replace all NA's the value that comes directly after it in the same column, then replace all the remaining na's with 0
     
     data_set.fillna(method = 'bfill', axis=0).fillna(0)
 
-Add a new column to data set
+## Add a new column to data set
 
     data_set['NewColomn'] = data_set['Age'].isnull()
 
-For in if syntax
+## For in if syntax
 
     a=[1,2,3,4,5]
     b = [v for v in a if v%2 ==0] # [2,4]
     # Get the index of the list
     print ([i for i, e in enumerate([1, 2, 1]) if e == 1])   
  
-Find accuracy of the prediction
+## Find accuracy of the prediction
 
     from sklearn import metrics
     metrics.accuracy_score(y_test, y_pred)
 
-Parse date
+## Parse date
 
     date = '20/08/1981'
     date_parsed = pd.to_datetime(date, format = "%d/%m/%Y")
@@ -60,27 +60,27 @@ Parse date
     month = date_parsed.month
     year = date_parsed.year
 
-Encode and decode
+## Encode and decode
 
     before = '你好'
     after = before.encode("utf8", errors = "replace")
     print(after.decode("utf8"))
 
-Read rawdata and detect charcoding
+## Read rawdata and detect charcoding
 
     import chardet
 
     with open("ming.csv", 'rb') as rawdata:
         result = chardet.detect(rawdata.read(10000))
 
-Data set unique, sort, lower case
+## Data set unique, sort, lower case
 
     unique_names = data_set['Name'].unique()
     sorted_names = unique_names.sort()
     lower_name_column = data_set['Name'].str.lower()
     trimmed_name_column = data_set['Name'].str.strip()
 
-Find similar words
+## Find similar words
 
     import fuzzywuzzy
     from fuzzywuzzy import process
@@ -88,49 +88,49 @@ Find similar words
     trimmed_name_column = data_set['Name'].str.strip()
     matches = fuzzywuzzy.process.extract("Braund, Mr. Owen Harris", trimmed_name_column, limit=10, scorer=fuzzywuzzy.fuzz.token_sort_ratio)
 
-Print mix objects - convert object to string
+## Print mix objects - convert object to string
     
     l = ['a','b']
     print ('list is'+str(l))
 
-Data set Group by and mean
+## Data set Group by and mean
 
     sex_survive_rate = data_set.groupby('Sex').mean()
 
-Select rows from data set
+## Select rows from data set
     
     #Select the rows with 'Name' column contains 'Master'
     boys = train[train['Name'].str.contains('Master')] 
     print(type(boys)) # DataFrame
 
-Split a string separated by comma
+## Split a string separated by comma
 
     str = "abc,def".split(',') # ['abc', 'def']
 
-Convert a True/False series to 1/0 Series
+## Convert a True/False series to 1/0 Series
 
     from pandas import Series
     series = Series([True, False, True])
     series.astype(int) #[1,0,1]
 
-Data frame custom index
+## Data frame custom index
 
     normal_index_data_frame = DataFrame({'col1': [1, 2], 'col2': [3, 4]})
     print(list(normal_index_data_frame.index)) # [0, 1]
     custom_index_data_frame = DataFrame({'col1': [1, 2], 'col2': [3, 4]}, index=['a','b'])
     print(list(custom_index_data_frame.index)) # ['a', 'b']
 
-Drop a column from data set
+## Drop a column from data set
 
     data_set = data_set.drop('Cabin', axis = 1) # axis=0 means drop row, axis=1 means drop colomn
     data_set.drop('Cabin', axis = 1, inplace = True) # Same effect as first line
 
-Iterate through rows of data set
+## Iterate through rows of data set
 
     for index, row in data_set.iterrows():
         print (str(index)+' '+str(row[0])+ ' '+str(row[1]))
 
-Slice/substring: a[start : end : step] # start through not past end, by step
+## Slice/substring: a[start : end : step] # start through not past end, by step
 
     a='abcdefg'
     print (a[0:4]) #abcd
@@ -144,7 +144,7 @@ Slice/substring: a[start : end : step] # start through not past end, by step
     print (a[-2::-1]) #fedceba
     print (a[:-3:-1]) #gf
 
-Lambda function
+## Lambda function
 
     def test_lambda(n):
         return lambda x: x+n
@@ -153,7 +153,7 @@ Lambda function
 
     func(4) # print 9
 
-Data frame pivot table
+## Data frame pivot table
 
     df = pd.DataFrame({"A": ["foo", "foo", "foo", "foo", "foo",
                          "bar", "bar", "bar", "bar"],
@@ -179,7 +179,7 @@ Data frame pivot table
     bar    9   13
     foo    5    6
 
-DataFrame set index (Move a column to index)
+## DataFrame set index (Move a column to index)
 
     df = pd.DataFrame({'month': [1, 4, 7, 10],
                        'year': [2012, 2014, 2013, 2014],
@@ -194,7 +194,7 @@ DataFrame set index (Move a column to index)
     2013      7    84
     2014     10    31
 
-Print new line and escape new line
+## Print new line and escape new line
 
     print('Ru\noob') 
     Ru
@@ -202,20 +202,20 @@ Print new line and escape new line
     print(r'Ru\noob')
     Ru\noob
 
-Double * and Double /
+## Double * and Double /
 
     print (2 ** 4) # 2^4 = 16
     print (3 / 2) # 1.5
     print (3 // 2) # 1, remove decimal point
 
-Define 1 element tuple
+## Define 1 element tuple
  
     tup = (1)
     print (type(tup)) #int, not a tuple
     tup = (1,)
     print (type(tup)) #tuple
 
-Set
+## Set
 
     student = {'Tom', 'Jim', 'Mary', 'Tom', 'Jack', 'Rose'}
     print(student)  # Remove duplicates
@@ -234,7 +234,7 @@ Set
     print(a & b)  # a and b, {'a', 'c'}
     print(a ^ b)  # either a or b, but not in (a and b), {'z', 'b', 'r', 'd', 'm', 'l'}
 
-Create an executable python file, called run.py
+## Create an executable python file, called run.py
   #### The content of run.py
 
     #! /usr/bin/env python3
@@ -245,7 +245,7 @@ Create an executable python file, called run.py
     chmod +x run.py
     ./run.py
 
-is and id() which returns address of memory
+## is and id() which returns address of memory
 
     a = 'abcdefg'
     b = 'abcdefg'
@@ -254,3 +254,21 @@ is and id() which returns address of memory
     print(id(b))
     print (id(a) == id(b)) # True
     print (a is b) # True
+
+## Format a string
+
+    print("My name is %s. I'm %d yeas old! " % ('Mingtao', 10))
+
+## Multiple line string and multiple line comments
+   
+    '''
+    abc = 'This is comment'
+    '''
+
+    multiple_line_string = '''
+    line 1
+    line 2
+    line 3
+    '''
+    
+    print(multiple_line_string)
