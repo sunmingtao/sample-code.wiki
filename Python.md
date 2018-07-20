@@ -369,3 +369,7 @@
     Output:
     100
     100
+
+## Add an 'index' column
+
+    data_set = data_set.reset_index()
