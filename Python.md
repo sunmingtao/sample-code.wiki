@@ -373,3 +373,8 @@
 ## Add an 'index' column
 
     data_set = data_set.reset_index()
+
+## Series.where() to replace
+
+    a = Series(range(1,5))
+    print(a.where(a<3, 100)) #Replace the items that don't satisfy the condition
