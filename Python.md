@@ -378,3 +378,14 @@
 
     a = Series(range(1,5))
     print(a.where(a<3, 100)) #Replace the items that don't satisfy the condition
+
+## Value count (Series)
+
+    from pandas import Series
+    a = Series(['a','a','b','b','b','c'])
+    a.value_counts()
+    
+    Output:
+    b    3
+    a    2
+    c    1
