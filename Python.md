@@ -389,3 +389,14 @@
     b    3
     a    2
     c    1
+
+## NP array shape and reshape
+
+    a = np.array([1,2,3,4])
+    a.shape # (4,)
+    b = a.reshape(-1, 1) # Convert to N rows, 1 column
+    b.shape # (4, 1)
+    c = a.reshape(1, -1) # Convert to 1 row, N columns
+    c.shape # (1, 4)
+    d = a.reshape(2, 2) # Convert to 2 rows, 2 columns
+    d.shape # (2, 2)
