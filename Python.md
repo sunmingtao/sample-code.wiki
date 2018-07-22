@@ -415,4 +415,20 @@ Convert between DataFrame and ndarray
     arr = df.values
     df2 = pd.DataFrame(arr, columns=columns)
     
+nparray concat
 
+    a = np.array([1, 2, 3]).reshape(-1,1)
+    b = np.array([4, 5, 6]).reshape(-1,1)
+    np.c_[a,b] # concatenate from left to right
+    Output:
+    array([[1, 4],
+          [2, 5],
+          [3, 6]])
+    np.r_[a,b] # concatenate from top to bottom
+    Output:
+    array([[1],
+       [2],
+       [3],
+       [4],
+       [5],
+       [6]])
