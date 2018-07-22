@@ -400,3 +400,8 @@
     c.shape # (1, 4)
     d = a.reshape(2, 2) # Convert to 2 rows, 2 columns
     d.shape # (2, 2)
+
+Convert a DataFrame to a ndarray
+
+    data_set.values()
+
