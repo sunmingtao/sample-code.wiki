@@ -54,7 +54,7 @@ search text 'SUNMINGTAO' (case insensitive -i) in folder msun recursively (-r)
 
 Find the process running on port 8080 and kill it
 
-    isof -i:8080
+    lsof -i:8080
     kill <pid>
 
 Replace text - sed
