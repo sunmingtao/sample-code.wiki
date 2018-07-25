@@ -438,3 +438,7 @@
     a,b = '123','abc'
     for i, j in zip(a,b):
         print (i,j)
+    Output:
+    1 a
+    2 b
+    3 c
