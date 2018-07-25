@@ -401,7 +401,7 @@
     d = a.reshape(2, 2) # Convert to 2 rows, 2 columns
     d.shape # (2, 2)
 
-Convert between DataFrame and ndarray
+## Convert between DataFrame and ndarray
 
     import pandas as pd
 
@@ -415,7 +415,7 @@ Convert between DataFrame and ndarray
     arr = df.values
     df2 = pd.DataFrame(arr, columns=columns)
     
-nparray concat
+## nparray concat
 
     a = np.array([1, 2, 3]).reshape(-1,1)
     b = np.array([4, 5, 6]).reshape(-1,1)
@@ -432,3 +432,9 @@ nparray concat
        [4],
        [5],
        [6]])
+
+## zip, aggregate elements from each iterables 
+
+    a,b = '123','abc'
+    for i, j in zip(a,b):
+        print (i,j)
