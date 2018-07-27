@@ -446,3 +446,7 @@
 ## Create an empty 2D array
 
     [[0 for col in range(4)] for row in range(11)]
+
+    # use numpy
+    import numpy as np
+    np.zeros((10,4)).astype(int).tolist()
