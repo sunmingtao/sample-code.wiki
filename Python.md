@@ -442,3 +442,7 @@
     1 a
     2 b
     3 c
+
+## Create an empty 2D array
+
+    [[0 for col in range(4)] for row in range(11)]
