@@ -454,3 +454,8 @@
     y = 0.5 * X ** 2 + X + 2 + np.random.randn(m, 1)
     plt.plot(X, y, 'b.') # b means blue, . means dot, not line
     plt.show()
+
+## Set plot x, y axix limit
+
+    import matplotlib.pyplot as plt
+    plt.axis([0,90,0,3]) # X between 0 and 90, Y between 0 and 3
