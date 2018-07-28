@@ -450,3 +450,11 @@
     # use numpy
     import numpy as np
     np.zeros((10,4)).astype(int).tolist()
+
+## Plot y = X function
+
+    import matplotlib.pyplot as plt
+    X = 6 * np.random.rand(m, 1) -3
+    y = 0.5 * X ** 2 + X + 2 + np.random.randn(m, 1)
+    plt.plot(X, y, 'b.') # b means blue, . means dot, not line
+    plt.show()
