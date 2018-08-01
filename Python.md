@@ -460,12 +460,18 @@
     import matplotlib.pyplot as plt
     plt.axis([0,90,0,3]) # X between 0 and 90, Y between 0 and 3
 
-## Reduce and lambda
+## Reduce, Filter, Map and lambda
 
     def add(x, y) :            # 两数相加
         return x + y
 
+    from functools import reduce
     reduce(add, [1,2,3,4,5])   # 计算列表和：1+2+3+4+5
     Output: 15
     reduce(lambda x, y: x+y, [1,2,3,4,5])  # 使用 lambda 匿名函数
     Output: 15
+
+    list(map(lambda x: x ** 2, [1,2,3,4]))
+    Output: [1, 4, 9, 16]
+    list(filter(lambda x: x>1, [1,2,3,4]))
+    Output: [2, 3, 4]
