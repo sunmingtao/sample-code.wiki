@@ -459,3 +459,13 @@
 
     import matplotlib.pyplot as plt
     plt.axis([0,90,0,3]) # X between 0 and 90, Y between 0 and 3
+
+## Reduce and lambda
+
+    def add(x, y) :            # 两数相加
+        return x + y
+
+    reduce(add, [1,2,3,4,5])   # 计算列表和：1+2+3+4+5
+    Output: 15
+    reduce(lambda x, y: x+y, [1,2,3,4,5])  # 使用 lambda 匿名函数
+    Output: 15
