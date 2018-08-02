@@ -480,3 +480,7 @@
 
     variables_names = [v.name for v in tf.trainable_variables()]
     print(variables_names)
+
+## Get a value of a tensor within a session
+
+    b0 = sess.run(sess.graph.get_tensor_by_name("dnn/outputs/bias:0"))
