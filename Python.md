@@ -475,3 +475,8 @@
     Output: [1, 4, 9, 16]
     list(filter(lambda x: x>1, [1,2,3,4]))
     Output: [2, 3, 4]
+
+## Tensorflow print out trainable_variables
+
+    variables_names = [v.name for v in tf.trainable_variables()]
+    print(variables_names)
