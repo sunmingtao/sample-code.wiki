@@ -484,3 +484,9 @@
 ## Get a value of a tensor within a session
 
     b0 = sess.run(sess.graph.get_tensor_by_name("dnn/outputs/bias:0"))
+
+## NP arange and array_split
+    
+    x = np.arange(7.0)
+    np.array_split(x, 3)
+    Output: [array([ 0.,  1.,  2.]), array([ 3.,  4.]), array([ 6.,  7.])]
