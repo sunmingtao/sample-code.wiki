@@ -490,3 +490,10 @@
     x = np.arange(7.0)
     np.array_split(x, 3)
     Output: [array([ 0.,  1.,  2.]), array([ 3.,  4.]), array([ 5.,  6.])]
+
+## Add a new dimension to an array
+
+    origin = np.zeros((50,50))
+    print(origin.shape) # 50, 50
+    expanded = np.expand_dims(origin, -1) # -1 means inserted new axis at the end
+    print(expanded.shape) # 50, 50, 1
