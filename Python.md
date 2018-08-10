@@ -497,3 +497,14 @@
     print(origin.shape) # 50, 50
     expanded = np.expand_dims(origin, -1) # -1 means inserted new axis at the end
     print(expanded.shape) # 50, 50, 1
+
+## Pandas merger
+
+    df1 = pd.DataFrame({'key': ['a', 'b', 'b', 'd'], 'data1': range(4)})
+    df2 = pd.DataFrame({'key': ['a', 'b', 'c'], 'data2': range(3)})  
+    pd.merge(df1, df2) # Merge on 'key' with all the duplicate values, the other values are ignored. 
+    Output:
+        key  data1  data2
+    0   a      0      0
+    1   b      1      1
+    2   b      2      1
