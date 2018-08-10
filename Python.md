@@ -508,3 +508,19 @@
     0   a      0      0
     1   b      1      1
     2   b      2      1
+
+## * used in function call unpacks tuple
+    
+    def sample(a, b, c):
+        print a, b, c
+ 
+    tp = ("Hello", "Python", "Learner")
+    sample(*tp)
+
+## ** used in function call unpacks dictionary
+
+    def sample(name="Sample Python Post", type="Post", Date=""):
+    print(name, type, Date)
+
+    d = {'type': "New Post", 'name': "* and ** in python", 'Date': ""}
+    sample(**d)
