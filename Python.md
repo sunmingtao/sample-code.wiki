@@ -524,3 +524,14 @@
 
     d = {'type': "New Post", 'name': "* and ** in python", 'Date': ""}
     sample(**d)
+
+## Resize an image and convert to grey scale
+
+    # Assuming old image is np array of size (height, width, 3)
+    from PIL import Image
+    INPUT_SHAPE = (84, 84)
+    pil_img = Image.fromarray(input_img)
+    resize_img = pil_img.resize(INPUT_SHAPE)
+    grey_img = resize_img.convert('L')
+    output_img = np.array(grey_img)
+    assert output_img.shape == (84,84)
