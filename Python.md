@@ -535,3 +535,12 @@
     grey_img = resize_img.convert('L')
     output_img = np.array(grey_img)
     assert output_img.shape == (84,84)
+
+## Update epsilon
+
+    epsilon = 1.
+    max_epsilon = 1.
+    min_epsilon =0.01
+    decay_rate = 0.005
+    for episode in range(100):
+        new_epsilon = min_epsilon + (max_epsilon - min_epsilon)*np.exp(-decay_rate*episode)
