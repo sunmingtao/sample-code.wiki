@@ -544,3 +544,16 @@
     decay_rate = 0.005
     for episode in range(100):
         new_epsilon = min_epsilon + (max_epsilon - min_epsilon)*np.exp(-decay_rate*episode)
+
+## Select index value from np array
+
+    a = np.array([[1,2,3],[4,5,6],[7,8,9]])
+    b = a[range(3), [0,1,2]]
+    print(b)
+    # Output: [1 5 9]
+
+## Time
+
+    import time
+    start_time = time.time()
+    end_time = time.time() - start_time
