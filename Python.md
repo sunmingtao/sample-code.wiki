@@ -557,3 +557,14 @@
     import time
     start_time = time.time()
     end_time = time.time() - start_time
+
+## Weighted sampling
+
+    aa = np.array([1,2,3,4])
+    print(np.random.choice(aa, 100, p=aa/sum(aa)))
+    # Output: array([3, 4, 4, 4, 4, 4, 1, 4, 4, 3, 1, 3, 1, 3, 3, 4, 3, 2, 3, 2, 4, 3,
+       4, 3, 4, 4, 1, 3, 4, 2, 2, 4, 3, 3, 4, 1, 4, 2, 2, 3, 4, 2, 3, 3,
+       4, 4, 3, 4, 1, 3, 1, 1, 3, 3, 1, 1, 4, 4, 4, 4, 3, 2, 2, 1, 2, 4,
+       4, 2, 2, 1, 4, 1, 2, 1, 2, 3, 3, 3, 4, 3, 4, 3, 3, 2, 2, 2, 4, 2,
+       4, 3, 2, 3, 3, 1, 4, 3, 1, 3, 4, 1])
+    # The proportion of 4 to 3 to 2 to 1 is 40%:30%:20%:10%
