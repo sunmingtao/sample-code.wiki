@@ -568,3 +568,25 @@
        4, 2, 2, 1, 4, 1, 2, 1, 2, 3, 3, 3, 4, 3, 4, 3, 3, 2, 2, 2, 4, 2,
        4, 3, 2, 3, 3, 1, 4, 3, 1, 3, 4, 1])
     # The proportion of 4 to 3 to 2 to 1 is 40%:30%:20%:10%
+
+## Quick testing tensorflow
+
+    import tensorflow as tf
+    from keras.losses import mean_squared_error
+
+    def my_loss(y_pred, y_true):
+        x = y_true - y_pred
+        return tf.reduce_sum(tf.square(x), axis=-1)
+
+
+    y_pred = tf.Variable([[1.,2.,3.],[1.,2.,3.]])
+    y_true = tf.Variable([[1.,2.,4.],[1.,2.,3.]])
+
+    sess = tf.InteractiveSession()
+    sess.run(tf.initialize_all_variables())
+
+    loss = mean_squared_error(y_pred, y_true)
+    loss2 = my_loss(y_pred, y_true)
+
+    loss_val, loss2_val = sess.run([loss, loss2])
+    print (loss_val, loss2_val)
