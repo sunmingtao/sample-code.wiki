@@ -590,3 +590,11 @@
 
     loss_val, loss2_val = sess.run([loss, loss2])
     print (loss_val, loss2_val)
+
+## Quick way to reshape numpy array from vector to matrix
+
+    arr = np.array([1,2,3,4])
+    print(arr.shape)
+    print(arr.reshape(-1, arr.shape[0]).shape) # Bad way
+    print(arr[None, :].shape) # Good way
+    
