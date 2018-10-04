@@ -597,4 +597,16 @@
     print(arr.shape)
     print(arr.reshape(-1, arr.shape[0]).shape) # Bad way
     print(arr[None, :].shape) # Good way
-    
+
+## Tensorflow Eager execution, Gradient, Optimizer applies gradient
+
+    import tensorflow as tf
+    tf.enable_eager_execution()
+    x = tf.contrib.eager.Variable([3.0], dtype=tf.float32) # Can't use tf.Variable due to eager execution
+    y = tf.contrib.eager.Variable([4.0], dtype=tf.float32)
+    with tf.GradientTape() as tape:
+        z = x ** 2 + y ** 2
+    grads = tape.gradient(z, [x, y])
+    opt = tf.train.GradientDescentOptimizer(learning_rate=0.01)
+    opt.apply_gradients(zip(grads, [x, y]))
+    print(grads, x.numpy(), y.numpy()) # Convert tensor to numpy array for output convenience
