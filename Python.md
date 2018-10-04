@@ -610,3 +610,6 @@
     opt = tf.train.GradientDescentOptimizer(learning_rate=0.01)
     opt.apply_gradients(zip(grads, [x, y]))
     print(grads, x.numpy(), y.numpy()) # Convert tensor to numpy array for output convenience
+
+    # Output
+    [<tf.Tensor: id=7247, shape=(1,), dtype=float32, numpy=array([6.], dtype=float32)>, <tf.Tensor: id=7228, shape=(1,), dtype=float32, numpy=array([8.], dtype=float32)>] [2.94] [3.92]
