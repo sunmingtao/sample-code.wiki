@@ -1,12 +1,12 @@
-Install scrapy
+## Install scrapy
  
-   pip install Scrapy
+    pip install Scrapy
 
-Create a new project
+## Create a new project
 
     scrapy startproject tutorial
 
-Edit example.py tutorial/spiders
+## Edit example.py tutorial/spiders
 
     import scrapy
 
@@ -21,6 +21,6 @@ Edit example.py tutorial/spiders
             after_correction = ' '.join(after_correction.split())
             print(after_correction)
 
-Run the project
+## Run the project
 
-    scrapy crawl dmoz
+    scrapy crawl example
