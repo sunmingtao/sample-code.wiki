@@ -24,3 +24,7 @@
 ## Run the project
 
     scrapy crawl example
+
+## XPath cheat sheet
+
+https://devhints.io/xpath
