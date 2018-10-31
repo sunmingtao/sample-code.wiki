@@ -613,3 +613,12 @@
 
     # Output
     [<tf.Tensor: id=7247, shape=(1,), dtype=float32, numpy=array([6.], dtype=float32)>, <tf.Tensor: id=7228, shape=(1,), dtype=float32, numpy=array([8.], dtype=float32)>] [2.94] [3.92]
+
+## Good way to create dictionary
+
+    def char_num(word):
+        return {ch: word.count(ch) for ch in word}
+
+    print(char_num('COMMUNICATION'))
+    # Output
+    {'C': 2, 'O': 2, 'M': 2, 'U': 1, 'N': 2, 'I': 2, 'A': 1, 'T': 1}
