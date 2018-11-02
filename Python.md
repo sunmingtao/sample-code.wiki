@@ -622,3 +622,14 @@
     print(char_num('COMMUNICATION'))
     # Output
     {'C': 2, 'O': 2, 'M': 2, 'U': 1, 'N': 2, 'I': 2, 'A': 1, 'T': 1}
+
+## Permutation and Combination
+    
+    import itertools
+    candidate_set = [1,2,3,4]
+    print(list(itertools.combinations(candidate_set, 2)))
+    # Output
+    [(1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)]
+    print(list(itertools.permutation(candidate_set, 2)))
+    # Output
+    [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4), (3, 1), (3, 2), (3, 4), (4, 1), (4, 2), (4, 3)]
