@@ -4,7 +4,7 @@ Input: "access_token":"abcdefg"
 
 Output: abcdefg
 
-General pattern
+## General usage
 
 ```sed 's/regexp/replacement/g'```
 
