@@ -40,6 +40,10 @@ Copy from remote server to local current folder (recursive and forceful)
     
     scp -rf msun@hammer:/export/home/msun/ .
 
+Find all java files under current directory
+
+    find . -name *.java
+
 Find .svn directory (-type d), then remove them and all their contents. Not sure what {} \ is for
     
     find . -type d -name .svn -exec rm -rf {} \;
