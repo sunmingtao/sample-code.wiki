@@ -65,7 +65,7 @@ Replace text - sed
 
     #Replace first occurrence of 'abc' with ?
     echo abcdeabc | sed "s/abc/?/" # print ?deabc
-    #Replace first occurrence of 'abc' with ?
+    #Replace all occurrences of 'abc' with ?
     echo abcdeabc | sed "s/abc/?/g" # print ?de?
 
 Execute the code first in Back quote `
