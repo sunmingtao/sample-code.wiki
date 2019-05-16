@@ -177,3 +177,17 @@ http://www.h2database.com/html/cheatSheet.html
 
     Joiner.on(",").skipNulls().join(Arrays.asList("a", "b", null));
     Splitter.on(',').trimResults().omitEmptyStrings().split(str)
+
+### Lombok
+
+    <dependency>
+        <groupId>org.projectlombok</groupId>
+        <artifactId>lombok</artifactId>
+        <version>1.18.8</version>
+    </dependency>
+
+    @Getter @Setter @RequiredArgsConstructor @ToString
+    public class User {
+        private final String name;
+        private int age;
+    }
