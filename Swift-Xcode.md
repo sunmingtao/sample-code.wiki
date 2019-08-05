@@ -35,5 +35,5 @@ let greeting2 = "Hello,world!"
 let index = greeting2.firstIndex(of: ",") ?? greeting2.endIndex
 let excludeIndexSubstring = greeting2[..<index] //"Hello" of type String.SubSequence
 let includeIndexSubstring = greeting2[...index] //"Hello," of type String.SubSequence
-let newString = String(excludeIndexSubstring)
+let newString = String(excludeIndexSubstring) //"Hello" of type String
 ```
