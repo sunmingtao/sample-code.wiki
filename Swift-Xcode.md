@@ -33,6 +33,7 @@ let secondLastChar = greeting[secondLastCharIndex] //'d'
 ```
 let greeting2 = "Hello,world!"
 let index = greeting2.firstIndex(of: ",") ?? greeting2.endIndex
-let excludeIndex = greeting2[..<index] //"Hello"
-let includeIndex = greeting2[...index] //"Hello,"
+let excludeIndexSubstring = greeting2[..<index] //"Hello" of type String.SubSequence
+let includeIndexSubstring = greeting2[...index] //"Hello," of type String.SubSequence
+let newString = String(excludeIndexSubstring)
 ```
