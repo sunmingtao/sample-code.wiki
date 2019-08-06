@@ -310,6 +310,12 @@ func greet(p person: String) -> String {
 }
 
 print(greet(p : "Anna"))
+
+func greeting(_ person: String) -> String {
+    return "Hello, " + person + "!"
+}
+
+print (greeting("Tom"))
 ```
 
 #### Multiple return values
@@ -354,4 +360,28 @@ if let bounds = minMax(array : [Int]()) {
 }else{
     print("Array is empty")
 }
+```
+
+#### Default Parameter Values
+
+```
+func someFunction(parameterWithoutDefault: Int, parameterWithDefault: Int = 12) {
+    print ("\(parameterWithoutDefault), \(parameterWithDefault)")
+}
+someFunction(parameterWithoutDefault: 3, parameterWithDefault: 6) // parameterWithDefault is 6
+someFunction(parameterWithoutDefault: 4)
+```
+
+#### Variadic Parameters (Equivalent to Java varargs)
+
+```
+func arithmeticMean(_ numbers: Double...) -> Double {
+    var total: Double = 0
+    for number in numbers {
+        total += number
+    }
+    return total / Double(numbers.count)
+}
+arithmeticMean(1, 2, 3, 4, 5) // returns 3.0, which is the arithmetic mean of these five numbers
+arithmeticMean(3, 8.25, 18.75) // returns 10.0, which is the arithmetic mean of these three numbers
 ```
