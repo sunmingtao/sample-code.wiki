@@ -468,3 +468,61 @@ print("zero!")
 ```
 
 ### Closure
+
+#### Basics
+
+```
+let names = ["Chris", "Alex", "Ewa", "Barry", "Daniella"]
+func backward(_ s1: String, _ s2: String) -> Bool {
+    return s1 > s2
+}
+var reversedNames = names.sorted(by: backward) // reversedNames is equal to ["Ewa", "Daniella", "Chris", "Barry", "Alex"]
+reversedNames = names.sorted(by: {(s1: String, s2: String) -> Bool in
+    return s1 > s2
+})
+reversedNames = names.sorted(by: {s1, s2 in return s1 > s2})
+reversedNames = names.sorted(by: {s1, s2 in s1 > s2})
+reversedNames = names.sorted(by: {$0 > $1})
+reversedNames = names.sorted(by: >)
+```
+
+#### Trailing Closures
+
+If you need to pass a closure expression to a function as the function’s final argument, it can be useful to write it as a trailing closure instead. A trailing closure is written after the function call’s parentheses, even though it is still an argument to the function.
+
+```
+reversedNames = names.sorted() { $0 > $1 }
+reversedNames = names.sorted { $0 > $1 } //If closure is the only argument
+```
+
+Here’s how you can use the map(_:) method with a trailing closure to convert an array of Int values into an array of String values. The array [16, 58, 510] is used to create the new array ["OneSix", "FiveEight", "FiveOneZero"]:
+
+```
+let digitNames = [
+    0: "Zero", 1: "One", 2: "Two",   3: "Three", 4: "Four",
+    5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine"
+]
+let numbers = [16, 58, 510]
+
+let closure = { (number : Int) -> String in
+    var number = number
+    var output = ""
+    repeat {
+        output = digitNames[number % 10]! + output
+        number /= 10
+    } while number > 0
+    return output
+}
+
+let strings = numbers.map(closure)
+
+let strings2 = numbers.map{ (number : Int) -> String in
+    var number = number
+    var output = ""
+    repeat {
+        output = digitNames[number % 10]! + output
+        number /= 10
+    } while number > 0
+    return output
+}
+```
