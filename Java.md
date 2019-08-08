@@ -191,3 +191,13 @@ http://www.h2database.com/html/cheatSheet.html
         private final String name;
         private int age;
     }
+
+### flatMap()
+
+```
+List<Student> list = Lists.newArrayList(student1, student2);
+List<String> collect = list.stream().map(x -> x.getBooks())   // Stream<Set<String>>
+                        .flatMap(x -> x.stream())   //Stream<String>
+                        .distinct()
+                        .collect(Collectors.toList());
+```
