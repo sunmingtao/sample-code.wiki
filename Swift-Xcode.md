@@ -612,3 +612,87 @@ func serve(customer customerProvider: @autoclosure () -> String) {
 serve(customer: {customersInLine.remove(at: 0)}) // Prints "Now serving Ewa!"
 serve(customer: customersInLine.remove(at: 0)) // {} can be omitted due to @autoclosure. Prints "Now serving Barry!"
 ```
+
+### Enumeration
+
+#### Basics
+
+```
+enum Beverage: CaseIterable {
+    case coffee, tea, juice
+}
+let numberOfChoices = Beverage.allCases.count
+print("\(numberOfChoices) beverages available")
+for beverage in Beverage.allCases {
+    print(beverage)
+}
+```
+
+#### Associated Values
+
+```
+enum Barcode {
+    case upc(Int, Int, Int, Int)
+    case qrCode(String)
+}
+
+var productBarcode = Barcode.upc(8, 85909, 51226, 3)
+
+switch productBarcode {
+case .upc(let numberSystem, let manufacturer, let product, let check):
+    print("UPC: \(numberSystem), \(manufacturer), \(product), \(check).")
+case .qrCode(let productCode):
+    print("QR code: \(productCode).")
+}
+```
+#### Raw Values
+
+```
+enum Animal: String {
+    case cat = "tom"
+    case mouse = "jerry"
+    case duck = "donald"
+}
+
+let aMouse = Animal.mouse
+print(aMouse.rawValue)
+
+enum Planet: Int, CaseIterable { //Implict raw values. the implicit value for each case is one more than the previous case. 
+    case mercury = 100, venus, earth, mars, jupiter, saturn, uranus, neptune
+}
+
+for p in Planet.allCases{
+    print ("\(p) = \(p.rawValue)") // 100 - 108
+}
+
+let possiblePlanet = Planet(rawValue: 102) //earth
+```
+
+#### Recursive Enumerations
+
+```
+enum ArithmeticExpression {
+    case number(Int)
+    indirect case addition(ArithmeticExpression, ArithmeticExpression)
+    indirect case multiplication(ArithmeticExpression, ArithmeticExpression)
+}
+
+let five = ArithmeticExpression.number(5)
+let four = ArithmeticExpression.number(4)
+let sum = ArithmeticExpression.addition(five, four)
+let product = ArithmeticExpression.multiplication(sum, ArithmeticExpression.number(2))
+
+func evaluate(_ expression: ArithmeticExpression) -> Int {
+    switch expression {
+    case let .number(value):
+        return value
+    case let .addition(left, right):
+        return evaluate(left) + evaluate(right)
+    case let .multiplication(left, right):
+        return evaluate(left) * evaluate(right)
+    }
+}
+
+print(evaluate(product))
+
+```
