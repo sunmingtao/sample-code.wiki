@@ -526,3 +526,63 @@ let strings2 = numbers.map{ (number : Int) -> String in
     return output
 }
 ```
+
+#### Capturing Values
+
+A nested function can capture any of its outer function’s arguments and can also capture any constants and variables defined within the outer function.
+
+```
+func makeIncrementer(forIncrement amount: Int) -> () -> Int {
+    var runningTotal = 0
+    func incrementer() -> Int {
+        runningTotal += amount
+        return runningTotal
+    }
+    return incrementer
+}
+
+var incrementBy5 = makeIncrementer(forIncrement: 5)
+print(incrementBy5()) // 5
+print(incrementBy5()) // 10
+var anotherIncrementBy5 = incrementBy5
+print(anotherIncrementBy5()) // 15
+
+var incrementBy10 = makeIncrementer(forIncrement: 10)
+print (incrementBy10()) // 10
+print (incrementBy10()) // 20
+print (incrementBy10()) // 30
+```
+
+#### Escaping closure
+
+```
+var completionHandlers: [() -> Void] = []
+func someFunctionWithEscapingClosure(completionHandler: @escaping () -> Void) { //completionHandler will be called later in the code after someFunctionWithEscapingClosure() is called 
+    completionHandlers.append(completionHandler)
+}
+
+func someFunctionWithNonescapingClosure(closure: () -> Void) {
+    closure()
+}
+
+class SomeClass {
+    var x = 10
+    func doSomething() {
+        someFunctionWithEscapingClosure {
+            print ("set x to 100")
+            self.x = 100
+        }
+        someFunctionWithNonescapingClosure {
+            print ("set x to 200")
+            x = 200
+        }
+    }
+}
+
+let instance = SomeClass()
+instance.doSomething()
+print(instance.x) //200 , "set x to 100" is not printed
+
+completionHandlers.first?()
+print(instance.x) //100
+```
