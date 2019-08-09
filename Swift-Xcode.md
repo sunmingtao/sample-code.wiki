@@ -694,5 +694,38 @@ func evaluate(_ expression: ArithmeticExpression) -> Int {
 }
 
 print(evaluate(product))
+```
+
+### Structs vs Classes
+
+#### Value types vs reference types
+
+Structs are value types while Classes are reference types
 
 ```
+var struct1 = MyStruct()
+struct1.name = "old name"
+var struct2 = struct1
+struct2.name = "new name"
+//Now struct1.name = "old name"
+
+var class1 = MyClass()
+class1.name = "old name"
+var class2 = class1
+class2.name = "new name"
+//Now class1.name = "new name"
+```
+
+#### === vs ==
+
+Note that identical to (represented by three equals signs, or ===) doesn’t mean the same thing as equal to (represented by two equals signs, or ==).
+
+```
+let class1 = MyClass(name: "name")
+let class2 = class1
+let class3 = MyClass(name: "name")
+class1 === class2 //True
+class1 === class3 //False
+class1 == class3 //Maybe True TODO
+```
+
