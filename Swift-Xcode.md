@@ -729,3 +729,37 @@ class1 === class3 //False
 class1 == class3 //Maybe True TODO
 ```
 
+#### Lazy init
+
+```
+class DataImporter {
+    
+    var filename : String
+    
+    init() {
+        print ("Init Data Importer")
+        filename = "data.txt"
+    }
+    
+
+    // the DataImporter class would provide data importing functionality here
+}
+
+class DataManager {
+    lazy var importer = DataImporter()
+    //var importer = DataImporter()
+    func doStuff(){
+        print ("Do stuff")
+    }
+    func doImport(){
+        print (importer.filename)
+    }
+    
+}
+
+let manager = DataManager()
+manager.doStuff()
+manager.doImport()
+// Prints Do stuff, Init Data Importer, data.txt with lazy keyword
+// Prints Init Data Importer, Do stuff, data.txt without lazy keyword
+```
