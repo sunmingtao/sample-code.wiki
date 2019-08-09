@@ -586,3 +586,29 @@ print(instance.x) //200 , "set x to 100" is not printed
 completionHandlers.first?()
 print(instance.x) //100
 ```
+
+#### Autoclosure
+
+```
+var customersInLine = ["Chris", "Alex", "Ewa", "Barry", "Daniella"]
+print(customersInLine.count) // Prints "5"
+
+let customerProvider = { customersInLine.remove(at: 0) } //type is () -> String
+print(customersInLine.count) // Prints "5"
+
+print("Now serving \(customerProvider())!") // Prints "Now serving Chris!"
+print(customersInLine.count) // Prints "4"
+
+// customersInLine is ["Ewa", "Barry", "Daniella"]
+func serve(customer customerProvider: () -> String) {
+    print("Now serving \(customerProvider())!")
+}
+serve(customer: {customersInLine.remove(at: 0)}) // Prints "Now serving Alex!"
+
+// customersInLine is ["Ewa", "Barry", "Daniella"]
+func serve(customer customerProvider: @autoclosure () -> String) {
+    print("Now serving \(customerProvider())!")
+}
+serve(customer: {customersInLine.remove(at: 0)}) // Prints "Now serving Ewa!"
+serve(customer: customersInLine.remove(at: 0)) // {} can be omitted due to @autoclosure. Prints "Now serving Barry!"
+```
