@@ -810,3 +810,20 @@ stepCounter.totalSteps = 896
 // About to set totalSteps to 896
 // Added 536 steps
 ```
+
+#### Type Properties
+
+```
+struct SomeStructure {
+    static var storedTypeProperty = "Some value."
+    static var computedTypeProperty: Int {
+        return 1
+    }
+}
+
+print(SomeStructure.storedTypeProperty) // Prints "Some value."
+SomeStructure.storedTypeProperty = "Another value."
+print(SomeStructure.storedTypeProperty) // Prints "Another value."
+print(SomeStructure.computedTypeProperty) // Prints "1"
+SomeStructure.computedTypeProperty = 6 //Compilation error as computedTypeProperty is a read only property
+```
