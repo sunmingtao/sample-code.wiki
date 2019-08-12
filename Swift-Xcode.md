@@ -827,3 +827,60 @@ print(SomeStructure.storedTypeProperty) // Prints "Another value."
 print(SomeStructure.computedTypeProperty) // Prints "1"
 SomeStructure.computedTypeProperty = 6 //Compilation error as computedTypeProperty is a read only property
 ```
+
+### Methods
+
+#### mutating
+
+```
+struct Point {
+    var x = 0.0, y = 0.0
+    mutating func moveBy(x deltaX: Double, y deltaY: Double) {
+        x += deltaX
+        y += deltaY
+    }
+}
+```
+
+#### self
+
+```
+struct Point {
+    var x = 0.0, y = 0.0
+    mutating func moveBy(x deltaX: Double, y deltaY: Double) {
+        self = Point(x: x + deltaX, y: y + deltaY)
+    }
+}
+
+enum TriStateSwitch {
+    case off, low, high
+    mutating func next() {
+        switch self {
+        case .off:
+            self = .low
+        case .low:
+            self = .high
+        case .high:
+            self = .off
+        }
+    }
+}
+var ovenLight = TriStateSwitch.low
+ovenLight.next() // ovenLight is now equal to .high
+ovenLight.next() // ovenLight is now equal to .off
+```
+
+#### Type methods
+```
+class SomeClass {
+    class func someTypeMethod1() {
+        print ("calling method 1")
+    }
+    
+    static func someTypeMethod2() {
+        print ("calling method 2")
+    }
+}
+SomeClass.someTypeMethod1() //Prints "calling method 1"
+SomeClass.someTypeMethod2() //Prints "calling method 2"
+```
