@@ -3,6 +3,8 @@
 | Command        | Description              |  
 |----------------|:------------------------:|
 |dd              | Delete a line            |
+|dd p            | Move a line              |
+|yy p            | Duplicate a line         |
 |dw	         | Delete a word            |
 |0               | Beginning of a line      |
 |$	         | End of a line            |
