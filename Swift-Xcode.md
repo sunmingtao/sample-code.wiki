@@ -988,3 +988,17 @@ struct Celsius {
 let boilingPointOfWater = Celsius(fromFahrenheit: 212.0) // boilingPointOfWater.temperatureInCelsius is 100.0
 let freezingPointOfWater = Celsius(fromKelvin: 273.15) // freezingPointOfWater.temperatureInCelsius is 0.0
 ```
+
+#### Memberwise Initializers for Structure Types
+
+```
+struct Size {
+    var width = 0.0, height = 0.0
+}
+let twoByTwo = Size(width: 2.0, height: 2.0) //Good 
+
+class Size2 {
+    var width = 0.0, height = 0.0
+}
+let twoByTwo2 = Size2(width: 2.0, height: 2.0) //Compilation error
+```
