@@ -1002,3 +1002,77 @@ class Size2 {
 }
 let twoByTwo2 = Size2(width: 2.0, height: 2.0) //Compilation error
 ```
+
+#### self.init()
+
+```
+struct Size {
+    var width = 0.0, height = 0.0
+}
+struct Point {
+    var x = 0.0, y = 0.0
+}
+
+struct Rect {
+    var origin = Point()
+    var size = Size()
+    init() {}
+    init(origin: Point, size: Size) {
+        self.origin = origin
+        self.size = size
+    }
+    init(center: Point, size: Size) {
+        let originX = center.x - (size.width / 2)
+        let originY = center.y - (size.height / 2)
+        self.init(origin: Point(x: originX, y: originY), size: size)
+    }
+}
+```
+
+#### Designated init and Convenience init
+
+```
+class Food {
+    var name: String
+    init(name: String) { //designated init
+        self.name = name
+    }
+    convenience init() {
+        self.init(name: "[Unnamed]") //Convenience init() must call designated init()
+    }
+}
+
+class RecipeIngredient: Food {
+    var quantity: Int
+    init(name: String, quantity: Int) { //designated init
+        self.quantity = quantity
+        //self.name = name //This line causes compilation error
+        super.init(name: name)
+    }
+    override convenience init(name: String) { //Convenience init
+        self.init(name: name, quantity: 1)
+    }
+    convenience init(quantity: Int) {
+        self.init(name:"[Unnamed]", quantity: quantity)
+    }
+}
+
+let oneMysteryItem = RecipeIngredient() //no-arg init() is inherited from superclass
+let oneBacon = RecipeIngredient(name: "Bacon")
+let sixEggs = RecipeIngredient(name: "Eggs", quantity: 6)
+
+class ShoppingListItem: RecipeIngredient {
+    var purchased = false
+    var price = 0.0
+    var description: String {
+        var output = "\(quantity) x \(name)"
+        output += purchased ? " ✔" : " ✘"
+        return output
+    }
+}
+//Because it provides a default value for all of the properties it introduces and does not define any initializers itself, ShoppingListItem automatically inherits all of the designated and convenience initializers from its superclass.
+let shoppingList1 = ShoppingListItem()
+let shoppingList2 = ShoppingListItem(name: "banana", quantity: 2)
+let shoppingList3 = ShoppingListItem(name: "banana")
+let shoppingList4 = ShoppingListItem(quantity: 3)
+```
