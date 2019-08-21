@@ -1208,3 +1208,7 @@ playerOne = nil
 print("The bank now has \(Bank.coinsInBank) coins")
 // Prints "The bank now has 10000 coins"
 ```
+
+### weak self
+
+https://www.avanderlee.com/swift/weak-self/
