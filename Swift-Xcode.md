@@ -1212,3 +1212,4 @@ print("The bank now has \(Bank.coinsInBank) coins")
 ### weak self
 
 https://www.avanderlee.com/swift/weak-self/
+https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html
