@@ -1318,3 +1318,28 @@ func writeFile() {
     // Write changes to the file
 }
 ```
+
+### Type casting
+
+#### Check type
+
+```
+for item in library {
+    if item is Movie {
+        movieCount += 1
+    } else if item is Song {
+        songCount += 1
+    }
+}
+```
+
+#### Downcasting
+```
+for item in library {
+    if let movie = item as? Movie {
+        print("Movie: \(movie.name), dir. \(movie.director)")
+    } else if let song = item as? Song {
+        print("Song: \(song.name), by \(song.artist)")
+    }
+}
+```
