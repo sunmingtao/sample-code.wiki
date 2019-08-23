@@ -1416,3 +1416,58 @@ extension Int {
 746381295[2] // returns 2
 746381295[8] // returns 7
 ```
+
+### Protocols
+
+#### Properties
+
+```
+protocol FullyNamed {
+    var fullName: String { get set }
+}
+
+struct Person: FullyNamed {
+    var fullName: String
+}
+```
+
+#### Methods
+
+```
+protocol RandomNumberGenerator {
+    func random() -> Double
+}
+
+class LinearCongruentialGenerator: RandomNumberGenerator {
+    var lastRandom = 42.0
+    let m = 139968.0
+    let a = 3877.0
+    let c = 29573.0
+    func random() -> Double {
+        lastRandom = ((lastRandom * a + c).truncatingRemainder(dividingBy:m))
+        return lastRandom / m
+    }
+}
+```
+
+#### Mutating methods
+
+```
+protocol Togglable {
+    mutating func toggle()
+}
+
+enum OnOffSwitch: Togglable {
+    case off, on
+    mutating func toggle() {
+        switch self {
+        case .off:
+            self = .on
+        case .on:
+            self = .off
+        }
+    }
+}
+var lightSwitch = OnOffSwitch.off
+lightSwitch.toggle()
+```
