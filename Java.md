@@ -201,3 +201,22 @@ List<String> collect = list.stream().map(x -> x.getBooks())   // Stream<Set<Stri
                         .distinct()
                         .collect(Collectors.toList());
 ```
+
+### Double check locking
+
+```
+public final class SingletonDemo {  
+    private static volatile SingletonDemo instance;  
+    private SingletonDemo() { }  
+    public static SingletonDemo getInstance() {  
+        if (instance == null ) {  
+    	    synchronized (SingletonDemo.class) {  
+        	if (instance == null) {  
+        	    instance = new SingletonDemo();  
+        	}  
+       	    }  
+     	}  
+   	return instance;  
+    }  
+}
+```
