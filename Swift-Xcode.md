@@ -1213,3 +1213,108 @@ print("The bank now has \(Bank.coinsInBank) coins")
 
 https://www.avanderlee.com/swift/weak-self/
 https://docs.swift.org/swift-book/LanguageGuide/AutomaticReferenceCounting.html
+
+### Optional chain
+
+#### Call method and set property through optional chain
+```
+class Person {
+    var residence: Residence?
+    
+}
+
+class Residence {
+    var numberOfRooms: Int
+    
+    init(_ numberOfRooms: Int) {
+        self.numberOfRooms = numberOfRooms
+    }
+    
+    func printNumberOfRooms(){
+        print ("Number of rooms is \(numberOfRooms)")
+    }
+}
+
+var person = Person()
+var residence = Residence(1)
+person.residence = residence
+if person.residence?.printNumberOfRooms() != nil {
+    print("It was possible to print the number of rooms.")
+}else{
+    print("It was not possible to print the number of rooms.")
+}
+
+if (person.residence?.numberOfRooms = 8) != nil {
+    print("It was possible to set the number of rooms.")
+} else {
+    print("It was not possible to set the number of rooms.")
+}
+```
+
+### Error handling
+
+```
+do {
+    try buyFavoriteSnack(person: "Alice", vendingMachine: vendingMachine)
+    print("Success! Yum.")
+} catch VendingMachineError.invalidSelection {
+    print("Invalid Selection.")
+} catch VendingMachineError.outOfStock {
+    print("Out of Stock.")
+} catch VendingMachineError.insufficientFunds(let coinsNeeded) {
+    print("Insufficient funds. Please insert an additional \(coinsNeeded) coins.")
+} catch {
+    print("Unexpected error: \(error).")
+}
+```
+
+#### Catch is error
+
+```
+func nourish(with item: String) throws {
+    do {
+        try vendingMachine.vend(itemNamed: item)
+    } catch is VendingMachineError {
+        print("Invalid selection, out of stock, or not enough money.")
+    }
+}
+```
+
+#### Converting Errors to Optional Values
+
+If an error is thrown while evaluating the try? expression, the value of the expression is nil.
+
+```
+let x = try? someThrowingFunction()
+```
+
+#### Disabling Error Propagation
+
+No error is supposed to occur here
+```
+let photo = try! loadImage(atPath: "./Resources/John Appleseed.jpg")
+```
+
+#### Defer
+
+Defer statements execute in reverse order
+```
+func printStringNumbers() {
+    defer { print("1") }
+    defer { print("2") }
+    defer { print("3") }
+    
+    print("4")
+}
+
+printStringNumbers() //Prints 4,3,2,1
+```
+
+```
+func writeFile() {
+    let file: FileHandle? = FileHandle(forReadingAtPath: filepath)
+    defer { file?.closeFile() } //make sure not to forget to close the file
+    
+    // Write changes to the file
+}
+```
