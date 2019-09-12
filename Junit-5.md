@@ -124,11 +124,8 @@
     import org.mockito.ArgumentMatchers;
 
     when(customerEcardConfigService.createCustomerEcardConfig(ArgumentMatchers.isA(BusinessCustomerLink.class)))
-       .thenAnswer(new Answer<CustomerEcardConfig>() {
-        @Override
-        public CustomerEcardConfig answer(InvocationOnMock invocation) throws Throwable {
-            BusinessCustomerLink link = invocation.getArgument(0);
-            link.setId(1L);
-            return null;
-        }
+      .then((i) -> {
+          BusinessCustomerLink link = i.getArgument(0);
+          link.setId(1L);
+          return null;
     });
