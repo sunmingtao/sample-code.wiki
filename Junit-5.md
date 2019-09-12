@@ -119,3 +119,16 @@
     verify(httpclient, times(1)).execute(httpPostArgument.capture(), Mockito.eq(responseHandler));
     HttpPost httpPost = httpPostArgument.getValue();
     assertThat(httpPost.getEntity().getContentLength(), is(0L));
+
+    /** Answer */
+    import org.mockito.ArgumentMatchers;
+
+    when(customerEcardConfigService.createCustomerEcardConfig(ArgumentMatchers.isA(BusinessCustomerLink.class)))
+       .thenAnswer(new Answer<CustomerEcardConfig>() {
+        @Override
+        public CustomerEcardConfig answer(InvocationOnMock invocation) throws Throwable {
+            BusinessCustomerLink link = invocation.getArgument(0);
+            link.setId(1L);
+            return null;
+        }
+    });
