@@ -16,3 +16,4 @@
 | sout              | System.out.println()        |
 | Cmd + F8          | Toggle breakpoint           |
 | Shift + F8        | Step out                    |
+| Shift + F6        | Rename                      |
