@@ -15,6 +15,7 @@
 | Alt + F8          | Evaluate when debugging     |
 | sout              | System.out.println()        |
 | Cmd + F8          | Toggle breakpoint           |
+| F9                | Run till the end            |
 | Shift + F8        | Step out                    |
 | Shift + F6        | Rename                      |
 | Shift + Alt + Cmd + LEFT | Move code element to left |
