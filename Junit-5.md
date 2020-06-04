@@ -23,6 +23,12 @@
         <version>5.4.2</version>
         <scope>test</scope>
     </dependency>
+    <dependency>
+	<groupId>org.junit.jupiter</groupId>
+	<artifactId>junit-jupiter-params</artifactId>
+	<version>5.4.2</version>
+	<scope>test</scope>
+    </dependency>
     <dependency> <!-- Allows the legacy unit tests code under JUnit 4 still to run -->
         <groupId>org.junit.vintage</groupId>
         <artifactId>junit-vintage-engine</artifactId>
@@ -129,3 +135,15 @@
           link.setId(1L);
           return null;
     });
+
+    /** ParameterizedTest */
+    import org.junit.jupiter.params.ParameterizedTest;
+    import org.junit.jupiter.params.provider.ValueSource;
+
+    @ParameterizedTest
+    @ValueSource(strings = { "1", Integer.MAX_VALUE+"" })
+    public void validValue(String value) {
+        jobConfig.setName(JobConfigName.BULK_EDIT_THRESHOLD);
+        jobConfig.setValue(value);
+        assertFalse(jobConfig.validateValue().isPresent());
+    }
