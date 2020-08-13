@@ -36,6 +36,10 @@
 |cd     -                   | swap between current and previous directory        |
 |ps -ef \| grep ndp        | Find processes that contain 'ndp'          |  
 
+Simple SCP example
+
+    scp msun@hammer:banjo-dev.sql .
+
 Copy from remote server to local current folder (recursive and forceful)
     
     scp -rf msun@hammer:/export/home/msun/ .
