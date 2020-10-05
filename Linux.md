@@ -19,6 +19,7 @@
 |ln -s source dest	    | Create a soft link from source to dest [hard link vs soft link](http://linuxgazette.net/105/pitcher.html)  |
 |touch a.txt	            | Create empty file, if a.txt exists, change its last modified date    |
 |cat a.txt \| wc -w	    | Count the words in the file             |
+|cat a.txt \| wc -l	    | Count the lines in the file             |
 |diff -u a.txt b.txt	    | Check difference between two files      |
 |ls -ail	            | list all files (including hidden files) (a), inode (i), and permission (l) |
 |rm -rf folder	            | delete folder and all its contents      |	 
