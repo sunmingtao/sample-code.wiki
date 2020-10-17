@@ -36,6 +36,7 @@
 |export CDPATH=.:~:~/project| Define the base directory              |
 |cd     -                   | swap between current and previous directory        |
 |ps -ef \| grep ndp        | Find processes that contain 'ndp'          | 
+|ps aux \| grep ndp        | Find processes that contain 'ndp' ?         | 
 |find . -type f -size +30M -exec ls -lh {} + | List files larger than 30M with human readable size    |  
 |du -sh /var                | check size of the folder |
 
