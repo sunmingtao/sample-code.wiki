@@ -91,6 +91,7 @@
         public void hit14StandHard17() {
             Mockito.when(shoe.deal(anyLong(), any(Date.class))).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)); //This syntax works for Mock
             Mockito.doReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)).when(shoe2).deal(anyLong(), any(Date.class));  //This syntax works for both Mock and Spy 
+            Mockito.verify(job, Mockito.times(0)).listDeletedJobItems();
         }
 
         @Nested
