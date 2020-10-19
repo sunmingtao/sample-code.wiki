@@ -71,7 +71,7 @@
     import static com.googlecode.catchexception.CatchException.*;
     import static org.hamcrest.CoreMatchers.*;
     import static org.junit.Assert.*;
-    import static org.mockito.Mockito.*; 
+    import org.mockito.Mockito;
     import org.mockito.junit.jupiter.MockitoExtension;
     import org.junit.platform.runner.JUnitPlatform; 
     import mockit.MockUp;
@@ -89,8 +89,8 @@
 
         @Test
         public void hit14StandHard17() {
-            when(shoe.deal(anyLong(), any(Date.class))).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)); //This syntax works for Mock
-            doReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)).when(shoe2).deal(anyLong(), any(Date.class));  //This syntax works for both Mock and Spy 
+            Mockito.when(shoe.deal(anyLong(), any(Date.class))).thenReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)); //This syntax works for Mock
+            Mockito.doReturn(new Card(Rank.FOUR), new Card(Rank.KING), new Card(Rank.THREE)).when(shoe2).deal(anyLong(), any(Date.class));  //This syntax works for both Mock and Spy 
         }
 
         @Nested
