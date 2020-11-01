@@ -39,6 +39,11 @@
 |ps aux \| grep ndp        | Find processes that contain 'ndp' ?         | 
 |find . -type f -size +30M -exec ls -lh {} + | List files larger than 30M with human readable size    |  
 |du -sh /var                | check size of the folder |
+|cat /not_exist_file 2> FILE | Redirect STERR to file |
+|cat /not_exist_file &> FILE | Redirect both STDOUT and STERR to file |
+|cat /exist_file /not_exist_file |& grep "a" | Redirect both STDOUT and STERR through a pipe |
+
+
 
 Simple SCP example
 
