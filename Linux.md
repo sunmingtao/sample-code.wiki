@@ -14,7 +14,8 @@
 |tail -5 a.txt	            | Show last 5 lines of the file           |
 |sort a.txt	            | Sort the file                           |
 |uniq a.txt	            | Remove duplicate line of the file       |
-|tar xvzf a.tar.gz	    | Extract tar.gz or tgz file              |
+|tar -cvf a.tar folder	    | Archive into a tar file                 |
+|tar -xvzf a.tar.gz	    | Extract tar.gz or tgz file              |
 |locate *.java	            | File file on local system               |
 |ln -s source dest	    | Create a soft link from source to dest [hard link vs soft link](http://linuxgazette.net/105/pitcher.html)  |
 |touch a.txt	            | Create empty file, if a.txt exists, change its last modified date    |
