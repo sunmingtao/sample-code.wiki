@@ -43,7 +43,7 @@
 |cat /not_exist_file 2> FILE | Redirect STERR to file |
 |cat /not_exist_file &> FILE | Redirect both STDOUT and STERR to file |
 |cat /exist_file /not_exist_file \|& grep "a" | Redirect both STDOUT and STERR through a pipe |
-|echo '10.9.8.12' | sudo tee -a /etc/hosts | Append contents to a file requiring sudo privilege|
+|echo '10.9.8.12' \| sudo tee -a /etc/hosts | Append contents to a file requiring sudo privilege|
 
 
 
