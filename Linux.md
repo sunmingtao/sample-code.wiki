@@ -113,3 +113,10 @@ Go to the previous folder with pushd and popd
     cd 2
     cd 3
     popd #back to original folder where pushd 1 was executed
+
+ssh server without password
+
+```
+ssh-keygen # hit enter when prompting for passphrase
+ssh-copy-id hammer
+```
