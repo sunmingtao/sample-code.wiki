@@ -1,0 +1,23 @@
+```
+mkdir webpack-tutorial
+cd webpack-tutorial
+npm init -y # Generates package.json
+npm install webpack webpack-cli --save-dev # Install webpack dependency
+```
+
+Create js files
+
+```
+npx webpack # Generates main.js under dist folder
+```
+
+
+Notes:
+
+* `import helloWorld from './hello-world.js';` can be shortened to `import helloWorld from './hello-world'`
+* By default, webpack looks for `src/index.js` as the entry point. The `"main": "index.js",` in package.json is totally unrelated. 
+
+
+
+
+ 
