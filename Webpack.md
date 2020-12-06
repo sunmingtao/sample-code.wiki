@@ -11,6 +11,16 @@ Create js files
 npx webpack # Generates main.js under dist folder
 ```
 
+package.json
+
+```
+"scripts": {
+    "build": "webpack"
+}
+```
+
+`npm run build` is equal to `npx webpack`
+
 
 Notes:
 
