@@ -15,7 +15,7 @@ npx webpack # Generates main.js under dist folder
 Notes:
 
 * `import helloWorld from './hello-world.js';` can be shortened to `import helloWorld from './hello-world'`
-* By default, webpack looks for `src/index.js` as the entry point. The `"main": "index.js",` in package.json is totally unrelated. 
+* By default, webpack looks for `src/index.js` as the entry point. The `"main": "index.js",` in package.json is totally unrelated. The entry point is specified in the `webpack.config.js` file: `entry: './src/index.js`
 
 
 
