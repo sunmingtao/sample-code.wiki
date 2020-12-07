@@ -21,6 +21,42 @@ package.json
 
 `npm run build` is equal to `npx webpack`
 
+### Import picture
+
+js
+
+```import Kiwi from './details.png';```
+
+webpack.config.js
+
+```
+module.exports = {
+    ...
+    module: {
+        rules: [
+            {
+                test: /\.(png|jpg)$/,
+                use: [
+                    'file-loader'
+                ]
+            }
+        ]
+    }
+}
+```
+
+`npm install file-loader --save-dev`
+
+package.json
+
+```
+"devDependencies": {
+  "file-loader": "^6.2.0",
+  ...
+}
+```
+
+
 
 Notes:
 
