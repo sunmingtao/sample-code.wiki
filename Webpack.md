@@ -56,6 +56,25 @@ package.json
 }
 ```
 
+### Import sass
+
+webpack.config.js
+
+```
+module.exports = {
+    ...
+    module: {
+        rules: [
+            {
+                test: /\.scss$/,
+                use: ['style-loader', 'css-loader', 'sass-loader']
+            }
+        ]
+    }
+}
+```
+
+`npm install sass-loader node-sass --save-dev`
 
 
 Notes:
