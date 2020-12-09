@@ -76,6 +76,36 @@ module.exports = {
 
 `npm install sass-loader node-sass --save-dev`
 
+### Use babel to convert js to old style
+
+js
+
+```
+class HelloWorldButton {
+
+    buttonCssClass = 'hello-world-button'
+
+}
+```
+
+webpack.config.js
+
+```
+{
+    test: /\.js$/,
+    exclude: /node_modules/,
+    use: {
+        loader: 'babel-loader',
+        options: {
+            presets: ['@babel/env'],
+            plugins: ['@babel/plugin-proposal-class-properties']
+        }
+    }
+}
+```
+
+`npm install @babel/core babel-loader @babel/preset-env @babel/plugin-proposal-class-properties --save-dev`
+
 
 Notes:
 
